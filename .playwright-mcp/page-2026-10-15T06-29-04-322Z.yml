@@ -1,0 +1,2408 @@
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "About this item" [ref=e9] [cursor=pointer]:
+          - /url: "#featurebullets_feature_div"
+      - listitem [ref=e10]:
+        - link "Skip to buying options" [ref=e11] [cursor=pointer]:
+          - /url: "#buybox"
+          - text: Buying options
+      - listitem [ref=e12]:
+        - link "Reviews" [ref=e13] [cursor=pointer]:
+          - /url: "#customerReviews"
+    - separator [ref=e14]
+    - heading "Keyboard shortcuts" [level=2] [ref=e15]
+    - list "Keyboard shortcuts" [ref=e16]:
+      - listitem [ref=e17]:
+        - link "Search, alt, forward slash" [ref=e18] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e19]:
+            - generic [ref=e20]: Search
+            - generic [ref=e21]:
+              - generic [ref=e22]: alt
+              - generic [ref=e23]: +
+              - generic [ref=e24]: /
+      - listitem [ref=e25]:
+        - link "Cart, shift, alt, c" [ref=e26] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e27]:
+            - generic [ref=e28]: Cart
+            - generic [ref=e29]:
+              - generic [ref=e30]: shift
+              - generic [ref=e31]: +
+              - generic [ref=e32]: alt
+              - generic [ref=e33]: +
+              - generic [ref=e34]: C
+      - listitem [ref=e35]:
+        - link "Home, shift, alt, h" [ref=e36] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e37]:
+            - generic [ref=e38]: Home
+            - generic [ref=e39]:
+              - generic [ref=e40]: shift
+              - generic [ref=e41]: +
+              - generic [ref=e42]: alt
+              - generic [ref=e43]: +
+              - generic [ref=e44]: H
+      - listitem [ref=e45]:
+        - link "Your orders, shift, alt, o" [ref=e46] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e47]:
+            - generic [ref=e48]: Orders
+            - generic [ref=e49]:
+              - generic [ref=e50]: shift
+              - generic [ref=e51]: +
+              - generic [ref=e52]: alt
+              - generic [ref=e53]: +
+              - generic [ref=e54]: O
+      - listitem [ref=e55]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e56] [cursor=pointer]:
+          - generic [ref=e57]:
+            - generic [ref=e58]: Show/Hide shortcuts
+            - generic [ref=e59]:
+              - generic [ref=e60]: shift
+              - generic [ref=e61]: +
+              - generic [ref=e62]: alt
+              - generic [ref=e63]: +
+              - generic [ref=e64]: Z
+    - generic [ref=e70]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e71]:
+    - navigation "Primary" [ref=e72]:
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - link "Amazon.in" [ref=e76] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Chennai 600042 Update location" [ref=e79] [cursor=pointer]:
+            - generic [ref=e81]:
+              - generic [ref=e82]: Delivering to Chennai 600042
+              - generic [ref=e83]: Update location
+        - search [ref=e86]:
+          - generic [ref=e89]:
+            - generic [ref=e91]: All
+            - combobox "Select the department you want to search in" [ref=e93] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e96]
+          - generic "Go" [ref=e99] [cursor=pointer]:
+            - button "Go" [ref=e100]
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e104] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e107]:
+                - img "India" [ref=e108]
+                - generic [ref=e109]: EN
+            - button "Expand to Change Language or Country" [ref=e110] [cursor=pointer]
+          - generic [ref=e111]:
+            - link "Hello, sign in Account & Lists" [ref=e112] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fdp%2FB0HJB7MQ97%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e114]: Hello, sign in
+              - generic [ref=e115]: Account & Lists
+            - button "Expand Account and Lists" [ref=e116] [cursor=pointer]
+          - link "Returns & Orders" [ref=e117] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e118]: Returns
+            - generic [ref=e119]: "& Orders"
+          - link "0 items in cart" [ref=e120] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e122]: "0"
+            - generic [ref=e125]: Cart
+      - generic [ref=e126]:
+        - button "Open All Categories Menu" [ref=e128] [cursor=pointer]:
+          - generic [ref=e130]: All
+        - list [ref=e134]:
+          - listitem [ref=e135]:
+            - generic [ref=e136]:
+              - link "Fresh" [ref=e137] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=e138] [cursor=pointer]
+          - listitem [ref=e139]:
+            - link "Amazon Pay" [ref=e141] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e142]:
+            - link "Mobiles" [ref=e144] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e145]:
+            - link "Today's Deals" [ref=e147] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e148]:
+            - link "Coupons" [ref=e150] [cursor=pointer]:
+              - /url: /coupons?ref_=nav_cs_coupons
+          - listitem [ref=e151]:
+            - link "Flights" [ref=e153] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+          - listitem [ref=e154]:
+            - link "Electronics" [ref=e156] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e157]:
+            - link "Computers" [ref=e159] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e160]:
+            - link "New Releases" [ref=e162] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e163]:
+            - link "Bestsellers" [ref=e165] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e166]:
+            - link "Fashion" [ref=e168] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e169]:
+            - link "Home & Kitchen" [ref=e171] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e172]:
+            - link "Video Games" [ref=e174] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e175]:
+            - link "Baby" [ref=e177] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e178]:
+            - link "Sports, Fitness & Outdoors" [ref=e180] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e181]:
+            - link "Books" [ref=e183] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e184]:
+            - link "Kindle eBooks" [ref=e186] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e187]:
+            - link "Grocery & Gourmet Foods" [ref=e189] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e190]:
+            - link "Pet Supplies" [ref=e192] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e193]:
+            - link "Custom Products" [ref=e195] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e196]:
+            - link "Toys & Games" [ref=e198] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e199]:
+            - link "Car & Motorbike" [ref=e201] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e202]:
+            - link "Customer Service" [ref=e204] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e205]:
+            - link "Beauty & Personal Care" [ref=e207] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e208]:
+            - link "Gift Cards" [ref=e210] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e211]:
+            - link "Home Improvement" [ref=e213] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e214]:
+            - generic [ref=e215]:
+              - link "Prime" [ref=e216] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e217] [cursor=pointer]
+          - listitem [ref=e218]:
+            - link "AmazonBasics" [ref=e220] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e221]:
+            - link "Audible" [ref=e223] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e224]:
+            - link "Health, Household & Personal Care" [ref=e226] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+        - link "Jan26_Event" [ref=e230] [cursor=pointer]:
+          - /url: /events/greatindianfestival/?_encoding=UTF8&ref_=nav_swm_event&pf_rd_p=913c2c21-782e-4de5-909f-10ab3b6494e9&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=X2G95H4HGD25SJZKJYGN
+          - img "Jan26_Event" [ref=e231]
+      - list [ref=e234]:
+        - listitem [ref=e235]:
+          - link "Apple Products" [ref=e237] [cursor=pointer]:
+            - /url: /stores/page/88D59F86-9161-4804-A524-0A5B39CD714A/?_encoding=UTF8&ref_=topnav_storetab_inappledevicessubnav
+        - listitem [ref=e238]:
+          - link "iPhone" [ref=e240] [cursor=pointer]:
+            - /url: /stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&ref_=sv_inappledevicessubnav_1
+        - listitem [ref=e241]:
+          - link "iPad" [ref=e243] [cursor=pointer]:
+            - /url: /stores/page/7BF54492-9DE2-418D-90A5-58F5B84A3F44/?_encoding=UTF8&ref_=sv_inappledevicessubnav_2
+        - listitem [ref=e244]:
+          - link "Apple Watch" [ref=e246] [cursor=pointer]:
+            - /url: /stores/page/CDA06684-0468-4025-B349-5984B14B47E1/?_encoding=UTF8&ref_=sv_inappledevicessubnav_3
+        - listitem [ref=e247]:
+          - link "AirPods" [ref=e249] [cursor=pointer]:
+            - /url: /stores/page/058F468B-565F-4D14-A1F5-7FE5D780CCA2/ref_=sv_appledevicessubnav_9/?_encoding=UTF8&ref_=sv_inappledevicessubnav_4
+        - listitem [ref=e250]:
+          - link "MacBook" [ref=e252] [cursor=pointer]:
+            - /url: /stores/page/7EADD116-0941-4C15-A480-94AF6FFF3B43/?_encoding=UTF8&ref_=sv_inappledevicessubnav_5
+        - listitem [ref=e253]:
+          - link "Mac Desktops" [ref=e255] [cursor=pointer]:
+            - /url: /stores/page/D064BE6D-37FA-4D6A-B7D0-8E68C7089E24/?_encoding=UTF8&ref_=sv_inappledevicessubnav_6
+        - listitem [ref=e256]:
+          - link "Apple TV" [ref=e258] [cursor=pointer]:
+            - /url: /stores/page/8589BFC5-61A6-4588-BA08-720098379071/?_encoding=UTF8&ref_=sv_inappledevicessubnav_7
+        - listitem [ref=e259]:
+          - link "iPod touch" [ref=e261] [cursor=pointer]:
+            - /url: /stores/page/877A4C36-EF48-4E34-9894-24C012433064/ref_=sv_appledevicessubnav_10/?_encoding=UTF8&ref_=sv_inappledevicessubnav_8
+        - listitem [ref=e262]:
+          - link "Accessories" [ref=e264] [cursor=pointer]:
+            - /url: /stores/page/B631DA5D-1EA1-4870-8BC2-D7617CBD7291/?_encoding=UTF8&ref_=sv_inappledevicessubnav_9
+        - listitem [ref=e265]:
+          - link "Beats by Dr. Dre" [ref=e267] [cursor=pointer]:
+            - /url: /stores/Beats+by+Dr.+Dre/page/8D4F13AE-4ACE-466E-B1D6-18CB3458F74B/?_encoding=UTF8&ref_=sv_inappledevicessubnav_10
+      - dialog [ref=e268]
+  - main [ref=e271]:
+    - list [ref=e278]:
+      - listitem [ref=e279]:
+        - link "iPhone Duo" [ref=e281] [cursor=pointer]:
+          - /url: /l/222422880031
+          - paragraph [ref=e282]: iPhone Duo
+      - listitem [ref=e283]:
+        - link "iPhone 18 Pro Max" [ref=e285] [cursor=pointer]:
+          - /url: /dp/B0HJBHVTPN
+          - paragraph [ref=e286]: iPhone 18 Pro Max
+      - listitem [ref=e287]:
+        - link "iPhone 18 Pro" [ref=e289] [cursor=pointer]:
+          - /url: /dp/B0HJ9W3ZND
+          - paragraph [ref=e290]: iPhone 18 Pro
+      - listitem [ref=e291]:
+        - link "iPhone 17 Pro Max" [ref=e293] [cursor=pointer]:
+          - /url: /dp/B0FQF9B6K3
+          - paragraph [ref=e294]: iPhone 17 Pro Max
+      - listitem [ref=e295]:
+        - link "iPhone 17 Pro" [ref=e297] [cursor=pointer]:
+          - /url: /dp/B0FQF5DG3P
+          - paragraph [ref=e298]: iPhone 17 Pro
+      - listitem [ref=e299]:
+        - link "iPhone Air" [ref=e301] [cursor=pointer]:
+          - /url: /dp/B0FQFTV1NP
+          - paragraph [ref=e302]: iPhone Air
+      - listitem [ref=e303]:
+        - link "iPhone 17" [ref=e305] [cursor=pointer]:
+          - /url: /dp/B0FQFYXCC4
+          - paragraph [ref=e306]: iPhone 17
+      - listitem [ref=e307]:
+        - link "iPhone 17e" [ref=e309] [cursor=pointer]:
+          - /url: /dp/B0GQVL6STN
+          - paragraph [ref=e310]: iPhone 17e
+      - listitem [ref=e311]:
+        - link "iPhone Accessories" [ref=e313] [cursor=pointer]:
+          - /url: /stores/page/54BC8A08-9143-4B3A-85D7-0FB7A1D2B088?ingress=0&visitId=255ae241-ab4e-4a8b-bc3b-540d7aac2408&lp_slot=auto-sparkle-hsa-tetris&store_ref=SB_A08549443SCW9HJO3FDFJ&ref_=sbx_be_s_sparkle_nafd_logo
+          - paragraph [ref=e314]: iPhone Accessories
+    - generic [ref=e315]:
+      - generic [ref=e319]:
+        - img "Amazon Prime Logo" [ref=e321]
+        - generic [ref=e323]:
+          - text: Enjoy
+          - strong [ref=e324]: Unlimited FREE Same day/1-day delivery
+          - text: ", Prime offers everyday and more"
+        - button "Join Prime >>" [ref=e326] [cursor=pointer]:
+          - strong [ref=e327]: Join Prime >>
+      - generic [ref=e331]:
+        - group [ref=e334]:
+          - button "With Exchange Up to 40,500.00 off" [ref=e337] [cursor=pointer]:
+            - heading "With Exchange Up to 40,500.00 off" [level=5] [ref=e339]:
+              - generic [ref=e341]: With Exchange
+              - generic [ref=e344]:
+                - text: Up to
+                - text: 40,500.00 off
+          - generic [ref=e347]:
+            - button "Without Exchange 164,900.00" [expanded] [ref=e348]:
+              - heading "Without Exchange 164,900.00" [level=5] [ref=e350]:
+                - generic [ref=e353]: Without Exchange
+                - generic [ref=e356]: 164,900.00
+            - generic [ref=e362]:
+              - generic [ref=e364]:
+                - generic [ref=e367]:
+                  - generic [ref=e369]:
+                    - text: FREE delivery Saturday, 17 October.
+                    - link "Details about delivery costs and shipping methods" [ref=e370] [cursor=pointer]:
+                      - /url: /gp/help/customer/display.html/?nodeId=200534000
+                      - text: Details
+                  - generic [ref=e372]:
+                    - text: Or fastest delivery Tomorrow, 16 October. Order within 9 hrs 16 mins.
+                    - link "Details about delivery costs and shipping methods" [ref=e373] [cursor=pointer]:
+                      - /url: /gp/help/customer/display.html/?nodeId=200534000
+                      - text: Details
+                - button "Delivering to Chennai 600042 - Update location" [ref=e376] [cursor=pointer]:
+                  - generic [ref=e382]: Delivering to Chennai 600042 - Update location
+              - generic [ref=e385]: In stock
+              - generic [ref=e390] [cursor=pointer]:
+                - button "Add to cart" [ref=e391]
+                - generic [ref=e392]: Add to cart
+              - generic [ref=e397] [cursor=pointer]:
+                - button "Buy Now" [ref=e398]
+                - generic [ref=e399]: Buy Now
+              - group "Seller, shipping, and buying option details" [ref=e404]:
+                - generic [ref=e405]:
+                  - heading "Ships from" [level=4] [ref=e406]:
+                    - generic [ref=e407]: Ships from
+                  - generic [ref=e410]: Amazon
+                - generic [ref=e411]:
+                  - heading "Sold by" [level=4] [ref=e412]:
+                    - generic [ref=e413]: Sold by
+                  - link "Clicktech Retail Private Ltd" [ref=e417] [cursor=pointer]:
+                    - /url: /gp/help/seller/at-a-glance.html/ref=dp_merchant_link?ie=UTF8&seller=AJ6SIZC8YQDZX&asin=B0HJB7MQ97&ref_=dp_merchant_link&isAmazonFulfilled=1
+                - generic [ref=e419]:
+                  - generic [ref=e420]:
+                    - heading "Payment" [level=4] [ref=e421]:
+                      - generic [ref=e422]: Payment
+                    - button "Secure transaction" [ref=e425] [cursor=pointer]:
+                      - generic [ref=e426]: Secure transaction
+                  - generic [ref=e427]:
+                    - heading "Gift options" [level=4] [ref=e428]:
+                      - generic [ref=e429]: Gift options
+                    - button "Available at checkout" [ref=e432] [cursor=pointer]:
+                      - generic [ref=e434]: Available at checkout
+              - group "Include" [ref=e437]:
+                - heading "Add a Protection Plan:" [ref=e439]
+                - generic [ref=e440]:
+                  - generic [ref=e443]:
+                    - checkbox "1 Year Protect+ with AppleCare Service by Apple for ₹16,999.00" [ref=e444]
+                    - generic [ref=e445]:
+                      - link "1 Year Protect+ with AppleCare Service by Apple" [ref=e446] [cursor=pointer]:
+                        - /url: "#"
+                      - text: for ₹16,999.00
+                  - generic [ref=e449]:
+                    - checkbox "2 Year Protect+ with AppleCare Service by Apple for ₹33,999.00" [ref=e450]
+                    - generic [ref=e451]:
+                      - link "2 Year Protect+ with AppleCare Service by Apple" [ref=e452] [cursor=pointer]:
+                        - /url: "#"
+                      - text: for ₹33,999.00
+        - generic [ref=e456]:
+          - separator [ref=e457]
+          - link "Add to Wish List" [ref=e462] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HJB7MQ97&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inamazon&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&
+    - generic [ref=e466]:
+      - button "Share" [ref=e467]:
+        - button "Share" [ref=e468] [cursor=pointer]
+      - generic [ref=e471]:
+        - radiogroup "Image thumbnails" [ref=e473]:
+          - listitem [ref=e474]:
+            - radio [ref=e479] [cursor=pointer]
+          - listitem [ref=e481]:
+            - generic [ref=e483]:
+              - radio [ref=e486] [cursor=pointer]
+              - generic [ref=e488]: VIDEO
+          - listitem [ref=e489]:
+            - radio [ref=e494] [cursor=pointer]
+          - listitem [ref=e496]:
+            - radio [ref=e501] [cursor=pointer]
+          - listitem [ref=e503]:
+            - radio [ref=e508] [cursor=pointer]
+          - listitem [ref=e510]:
+            - radio [ref=e515] [cursor=pointer]
+          - listitem [ref=e517]:
+            - generic [ref=e521] [cursor=pointer]:
+              - radio "7+" [ref=e522]
+              - generic [ref=e524]: 7+
+        - generic [ref=e525]:
+          - generic [ref=e527]:
+            - list
+            - list [ref=e528]:
+              - listitem [ref=e529] [cursor=pointer]:
+                - button "iPhone 18 Pro (256 GB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=e532]:
+                  - img "iPhone 18 Pro (256 GB) - Black | 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture" [ref=e533]
+              - text:           
+          - link "Click to see full view" [ref=e537] [cursor=pointer]:
+            - /url: "#"
+      - text:           
+    - generic [ref=e538]:
+      - generic [ref=e540]:
+        - heading "iPhone 18 Pro (256 GB) - Black" [level=1] [ref=e541]
+        - generic [ref=e542]: 15.93 cm (6.3″) Super Retina XDR Display with ProMotion, A20 Pro Chip, 48MP Fusion Main Camera with Variable Aperture
+      - link "Visit the Apple Store" [ref=e545] [cursor=pointer]:
+        - /url: /stores/Apple/page/88D59F86-9161-4804-A524-0A5B39CD714A?lp_asin=B0HJB7MQ97&ref_=ast_bln
+      - generic [ref=e547]:
+        - generic "4.4 out of 5 stars" [ref=e549]:
+          - button "4.4 out of 5 stars" [ref=e551] [cursor=pointer]:
+            - text: "4.4"
+            - generic [ref=e553]: 4.4 out of 5 stars
+        - link "29 Reviews" [ref=e556] [cursor=pointer]:
+          - /url: "#averageCustomerReviewsAnchor"
+          - text: (29)
+      - generic [ref=e560]: 300+ bought in past month
+      - separator [ref=e561]
+      - generic [ref=e564]:
+        - generic [ref=e568]:
+          - generic [ref=e569]: ₹1,64,900.00
+          - generic [ref=e571]: ₹1,64,900
+        - generic [ref=e573]: Inclusive of all taxes
+        - generic [ref=e574]:
+          - generic [ref=e575]: EMI starts at ₹5,797. No Cost EMI available
+          - button "EMI options" [ref=e577] [cursor=pointer]: EMI options
+        - generic:
+          - table
+      - generic [ref=e585]:
+        - heading "Offers" [level=5] [ref=e589]
+        - region [ref=e591]:
+          - generic [ref=e593]:
+            - list [ref=e597]:
+              - listitem [ref=e598] [cursor=pointer]:
+                - generic [ref=e600]:
+                  - heading "Bank Offer" [level=6] [ref=e601]
+                  - generic [ref=e603]:
+                    - generic [ref=e604]: Upto ₹5,000.00 discount on SBI Credit Cards, SBI Debit Cards
+                    - generic [ref=e605]: Upto ₹5,000.00 discount on SBI Credit Cards, SBI D…
+                  - link "4 offers" [ref=e606]:
+                    - /url: "#"
+              - listitem [ref=e607] [cursor=pointer]:
+                - generic [ref=e609]:
+                  - heading "Cashback" [level=6] [ref=e610]
+                  - generic [ref=e612]:
+                    - generic [ref=e613]: Upto ₹4,947.00 cashback as Amazon Pay Balance when you pay with Amazon Pay ICICI Bank Credit Cards
+                    - generic [ref=e614]: Upto ₹4,947.00 cashback as Amazon Pay Balance when…
+                  - link "1 offer" [ref=e615]:
+                    - /url: "#"
+              - listitem [ref=e616] [cursor=pointer]:
+                - generic [ref=e618]:
+                  - heading "No Cost EMI" [level=6] [ref=e619]
+                  - generic [ref=e621]:
+                    - generic [ref=e622]: Upto ₹4,298.89 EMI interest savings on Amazon Pay ICICI Bank Credit Cards
+                    - generic [ref=e623]: Upto ₹4,298.89 EMI interest savings on Amazon Pay ICICI…
+                  - link "1 offer" [ref=e624]:
+                    - /url: "#"
+              - listitem [ref=e625] [cursor=pointer]:
+                - generic [ref=e627]:
+                  - heading "Partner Offers" [level=6] [ref=e628]
+                  - generic [ref=e630]:
+                    - generic [ref=e631]:
+                      - text: Get GST invoice and save up to 18% on business purchases.
+                      - link "Sign up for free" [ref=e632]:
+                        - /url: /gp/b/ref=apay_upi_sopp?node=16179244031
+                    - generic [ref=e633]: Get GST invoice and save up to 18% on business purchases.
+                  - link "1 offer" [ref=e634]:
+                    - /url: "#"
+            - button "Next page" [ref=e636] [cursor=pointer]:
+              - generic [ref=e639]: Next page
+      - region [ref=e642]:
+        - generic [ref=e644]:
+          - list [ref=e648]:
+            - listitem [ref=e649] [cursor=pointer]:
+              - button "10 days Service Centre Replacement" [ref=e654]
+            - listitem [ref=e655] [cursor=pointer]:
+              - button "Free Delivery" [ref=e659]
+            - listitem [ref=e660] [cursor=pointer]:
+              - button "1 Year Warranty" [ref=e664]
+            - listitem [ref=e665] [cursor=pointer]:
+              - button "Top Brand" [ref=e669]
+            - listitem [ref=e670] [cursor=pointer]:
+              - button "Amazon Delivered" [ref=e674]
+            - listitem [ref=e675] [cursor=pointer]:
+              - button "Secure transaction" [ref=e679]
+          - button "Next page" [ref=e681] [cursor=pointer]:
+            - generic [ref=e684]: Next page
+      - generic [ref=e690]:
+        - generic [ref=e691]:
+          - generic "Selected Colour is Black. Tap to collapse." [ref=e692] [cursor=pointer]:
+            - generic [ref=e694]: "Colour: Black"
+          - generic "There are 4 options." [ref=e695]:
+            - group "Make a Colour selection" [ref=e697]:
+              - radiogroup [ref=e698]:
+                - listitem [ref=e699]:
+                  - generic [ref=e702] [cursor=pointer]:
+                    - radio "Black ₹1,64,900.00 ₹1,64,900.00 In stock" [checked] [ref=e703]
+                    - generic [ref=e704]:
+                      - img [ref=e707]
+                      - separator [ref=e708]
+                      - generic [ref=e715]:
+                        - generic [ref=e716]: ₹1,64,900.00
+                        - generic [ref=e717]: ₹1,64,900.00
+                - listitem [ref=e718]:
+                  - generic [ref=e721] [cursor=pointer]:
+                    - radio "Silver ₹1,64,900.00 ₹1,64,900.00 In stock" [ref=e722]
+                    - generic [ref=e723]:
+                      - img [ref=e726]
+                      - separator [ref=e727]
+                      - generic [ref=e734]:
+                        - generic [ref=e735]: ₹1,64,900.00
+                        - generic [ref=e736]: ₹1,64,900.00
+                - listitem [ref=e737]:
+                  - generic [ref=e740] [cursor=pointer]:
+                    - radio "Burgundy ₹1,64,900.00 ₹1,64,900.00" [ref=e741]
+                    - generic [ref=e742]:
+                      - img [ref=e745]
+                      - separator [ref=e746]
+                      - generic [ref=e753]:
+                        - generic [ref=e754]: ₹1,64,900.00
+                        - generic [ref=e755]: ₹1,64,900.00
+                - listitem [ref=e756]:
+                  - generic [ref=e759] [cursor=pointer]:
+                    - radio "Glacier ₹1,64,900.00 ₹1,64,900.00 Available to ship in 1-2 days" [ref=e760]
+                    - generic [ref=e761]:
+                      - img [ref=e764]
+                      - separator [ref=e765]
+                      - generic [ref=e772]:
+                        - generic [ref=e773]: ₹1,64,900.00
+                        - generic [ref=e774]: ₹1,64,900.00
+        - generic [ref=e775]:
+          - generic "Selected Size is 256 GB. Tap to collapse." [ref=e776] [cursor=pointer]:
+            - generic [ref=e778]: "Size: 256 GB"
+          - generic "There are 4 options." [ref=e779]:
+            - group "Make a Size selection" [ref=e781]:
+              - radiogroup [ref=e782]:
+                - listitem [ref=e783]:
+                  - generic [ref=e786] [cursor=pointer]:
+                    - radio "1 TB" [ref=e787]
+                    - generic [ref=e791]: 1 TB
+                - listitem [ref=e792]:
+                  - generic [ref=e795] [cursor=pointer]:
+                    - radio "2 TB" [ref=e796]
+                    - generic [ref=e800]: 2 TB
+                - listitem [ref=e801]:
+                  - generic [ref=e804] [cursor=pointer]:
+                    - radio "256 GB" [checked] [ref=e805]
+                    - generic [ref=e809]: 256 GB
+                - listitem [ref=e810]:
+                  - generic [ref=e813] [cursor=pointer]:
+                    - radio "512 GB" [ref=e814]
+                    - generic [ref=e818]: 512 GB
+        - generic [ref=e819]:
+          - generic "Selected Configuration is Without Apple Care. Tap to collapse." [ref=e820] [cursor=pointer]:
+            - generic [ref=e822]: "Configuration: Without Apple Care"
+          - generic "There are 2 options." [ref=e823]:
+            - group "Make a Configuration selection" [ref=e825]:
+              - radiogroup [ref=e826]:
+                - listitem [ref=e827]:
+                  - generic [ref=e830] [cursor=pointer]:
+                    - radio "Without Apple Care" [checked] [ref=e831]
+                    - generic [ref=e835]: Without Apple Care
+                - listitem [ref=e836]:
+                  - generic [ref=e839] [cursor=pointer]:
+                    - radio "With Apple Care" [ref=e840]
+                    - generic [ref=e844]: With Apple Care
+      - list [ref=e848]:
+        - rowgroup [ref=e849]:
+          - listitem [ref=e850]: Brand Apple
+          - listitem [ref=e851]: Operating System iOS
+          - listitem [ref=e852]: Memory Storage Capacity 256 GB
+          - listitem [ref=e853]: Screen Size 6.3 Inches
+          - listitem [ref=e854]: Model Name iPhone 18 Pro
+      - generic [ref=e856]:
+        - separator [ref=e857]
+        - heading "About this item" [level=1] [ref=e858]
+        - list [ref=e859]:
+          - listitem [ref=e860]: Four gorgeous coloUrs. One durable design — Built to last with an aluminium unibody design featuring colour-matched back glass for a more uniform look.
+          - listitem [ref=e861]: Immersive pro display — A 15.93 cm (6.3″) Super Retina XDR display. Brighter. Better anti-reflection. ProMotion up to 120Hz.
+          - listitem [ref=e862]: Durable Ceramic Shield. Front and back — Built to last with Ceramic Shield back — and Ceramic Shield 2 front, with 3x better scratch resistance than iPhone 16 Pro.
+          - listitem [ref=e863]: Ultimate Pro camera system — 48MP Fusion Main camera with variable aperture for improved low-light photos and video and impressive depth of field. Custom Pro controls. And 8x optical-quality zoom.
+          - listitem [ref=e864]: 18MP Center Stage front camera — Flexible ways to frame your shot. Fit more people in the picture. Front and rear Dual Capture video. And more.
+          - listitem [ref=e865]: A20 Pro chip with next-generation vapour chamber and Dual 16-core Neural Engine. Up to 40% better GPU performance than iPhone 17 Pro. Purpose-built for AI.
+          - listitem [ref=e866]: BIG LEAP IN battery life — Up to 3 more hours video playback than iPhone 17 Pro. Up to 23 hours of use per charge. Faster wired charging, up to 50% in around 15 minutes with compatible adapter.
+        - button "Show More" [ref=e868] [cursor=pointer]: Show More
+      - link "Report an issue with this product" [ref=e874] [cursor=pointer]:
+        - /url: javascript:void(0)
+    - img "image 1" [ref=e883]
+    - img "image 1" [ref=e891]
+    - img "image 1" [ref=e899]
+    - img "image 1" [ref=e907]
+    - img "image 1" [ref=e915]
+    - img "image 1" [ref=e923]
+    - img "image 1" [ref=e931]
+    - generic:
+      - navigation:
+        - navigation "Navigate within the product detail page":
+          - navigation "Back to top jump link":
+            - generic:
+              - generic: Top
+          - navigation "About this item widget jump link":
+            - generic:
+              - generic: About this item
+          - navigation "Product information widget jump link":
+            - generic:
+              - generic: Product information
+          - navigation "Customer reviews widget jump link":
+            - generic:
+              - generic: Reviews
+        - navigation "Back to top Image jump link":
+          - img "iPhone 18 Pro (256 GB) - Black"
+        - navigation "Back to top title jump link":
+          - generic: iPhone 18 Pro (256 GB) - Black
+    - img "image 1" [ref=e939]
+    - img "image 1" [ref=e947]
+    - generic [ref=e949]:
+      - heading "Compare Apple iPhone products" [level=2] [ref=e951]
+      - table [ref=e953]:
+        - rowgroup [ref=e954]:
+          - row "iPhone 18 Pro Max iPhone 18 Pro iPhone Air iPhone 17 iPhone 17e iPhone 16" [ref=e955]:
+            - cell [ref=e956]
+            - cell "iPhone 18 Pro Max" [ref=e957]:
+              - link "iPhone 18 Pro Max" [ref=e960] [cursor=pointer]:
+                - /url: /dp/B0HJBHVTPN?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0HJBHVTPN
+                - img "iPhone 18 Pro Max" [ref=e961]
+            - cell "iPhone 18 Pro" [ref=e962]:
+              - link "iPhone 18 Pro" [ref=e965] [cursor=pointer]:
+                - /url: /dp/B0HJ9W3ZND?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0HJ9W3ZND
+                - img "iPhone 18 Pro" [ref=e966]
+            - cell "iPhone Air" [ref=e967]:
+              - link "iPhone Air" [ref=e970] [cursor=pointer]:
+                - /url: /dp/B0FQFTV1NP?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0FQFTV1NP
+                - img "iPhone Air" [ref=e971]
+            - cell "iPhone 17" [ref=e972]:
+              - link "iPhone 17" [ref=e975] [cursor=pointer]:
+                - /url: /dp/B0FQFYXCC4?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0FQFYXCC4
+                - img "iPhone 17" [ref=e976]
+            - cell "iPhone 17e" [ref=e977]:
+              - link "iPhone 17e" [ref=e980] [cursor=pointer]:
+                - /url: /dp/B0GQVJCHGD?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0GQVJCHGD
+                - img "iPhone 17e" [ref=e981]
+            - cell "iPhone 16" [ref=e982]:
+              - link "iPhone 16" [ref=e985] [cursor=pointer]:
+                - /url: /dp/B0DGJ7TGDR?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0DGJ7TGDR
+                - img "iPhone 16" [ref=e986]
+          - row "DEVICE iPhone 18 Pro Max iPhone 18 Pro iPhone Air iPhone 17 iPhone 17e iPhone 16" [ref=e987]:
+            - columnheader "DEVICE" [ref=e988]:
+              - generic [ref=e989]: DEVICE
+            - columnheader "iPhone 18 Pro Max" [ref=e990]:
+              - link "iPhone 18 Pro Max" [ref=e992] [cursor=pointer]:
+                - /url: /dp/B0HJBHVTPN?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0HJBHVTPN
+            - columnheader "iPhone 18 Pro" [ref=e993]:
+              - link "iPhone 18 Pro" [ref=e995] [cursor=pointer]:
+                - /url: /dp/B0HJ9W3ZND?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0HJ9W3ZND
+            - columnheader "iPhone Air" [ref=e996]:
+              - link "iPhone Air" [ref=e998] [cursor=pointer]:
+                - /url: /dp/B0FQFTV1NP?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0FQFTV1NP
+            - columnheader "iPhone 17" [ref=e999]:
+              - link "iPhone 17" [ref=e1001] [cursor=pointer]:
+                - /url: /dp/B0FQFYXCC4?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0FQFYXCC4
+            - columnheader "iPhone 17e" [ref=e1002]:
+              - link "iPhone 17e" [ref=e1004] [cursor=pointer]:
+                - /url: /dp/B0GQVJCHGD?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0GQVJCHGD
+            - columnheader "iPhone 16" [ref=e1005]:
+              - link "iPhone 16" [ref=e1007] [cursor=pointer]:
+                - /url: /dp/B0DGJ7TGDR?ref=amzdv_ucc_dp_lod_B0HJB7MQ97_B0DGJ7TGDR
+          - 'row "PRICE - ₹1,64,900.00 -20% ₹1,19,900.00 M.R.P.: ₹1,49,900.00 - ₹99,999.00 Great Indian Festival 5% off M.R.P.: ₹1,04,900.00 -14% ₹76,999.00 M.R.P.: ₹89,900.00" [ref=e1008]':
+            - rowheader "PRICE" [ref=e1009]:
+              - generic [ref=e1010]: PRICE
+            - cell "-" [ref=e1011]:
+              - generic [ref=e1013]: "-"
+            - cell "₹1,64,900.00" [ref=e1014]:
+              - generic [ref=e1016]: ₹1,64,900.00
+            - 'cell "-20% ₹1,19,900.00 M.R.P.: ₹1,49,900.00" [ref=e1017]':
+              - generic [ref=e1019]:
+                - text: "-20% ₹1,19,900.00"
+                - generic [ref=e1020]: "M.R.P.: ₹1,49,900.00"
+            - cell "-" [ref=e1021]:
+              - generic [ref=e1023]: "-"
+            - 'cell "₹99,999.00 Great Indian Festival 5% off M.R.P.: ₹1,04,900.00" [ref=e1024]':
+              - generic [ref=e1026]:
+                - text: ₹99,999.00
+                - generic [ref=e1028]:
+                  - generic [ref=e1032]: Great Indian Festival
+                  - generic [ref=e1033]: 5% off
+                - generic [ref=e1034]: "M.R.P.: ₹1,04,900.00"
+            - 'cell "-14% ₹76,999.00 M.R.P.: ₹89,900.00" [ref=e1035]':
+              - generic [ref=e1037]:
+                - text: "-14% ₹76,999.00"
+                - generic [ref=e1038]: "M.R.P.: ₹89,900.00"
+          - row "RATINGS 4.6 4.6 out of 5 stars (30) 4.4 4.4 out of 5 stars (29) 4.5 4.5 out of 5 stars (417) 4.7 4.7 out of 5 stars (769) 4.3 4.3 out of 5 stars (177) 4.5 4.5 out of 5 stars (2,777)" [ref=e1039]:
+            - rowheader "RATINGS" [ref=e1040]:
+              - generic [ref=e1041]: RATINGS
+            - cell "4.6 4.6 out of 5 stars (30)" [ref=e1042]:
+              - generic [ref=e1044]:
+                - text: "4.6"
+                - generic [ref=e1046]: 4.6 out of 5 stars
+                - link "(30)" [ref=e1047] [cursor=pointer]:
+                  - /url: /product-reviews/B0HJBHVTPN?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0HJBHVTPN
+            - cell "4.4 4.4 out of 5 stars (29)" [ref=e1048]:
+              - generic [ref=e1050]:
+                - text: "4.4"
+                - generic [ref=e1052]: 4.4 out of 5 stars
+                - link "(29)" [ref=e1053] [cursor=pointer]:
+                  - /url: /product-reviews/B0HJ9W3ZND?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0HJ9W3ZND
+            - cell "4.5 4.5 out of 5 stars (417)" [ref=e1054]:
+              - generic [ref=e1056]:
+                - text: "4.5"
+                - generic [ref=e1058]: 4.5 out of 5 stars
+                - link "(417)" [ref=e1059] [cursor=pointer]:
+                  - /url: /product-reviews/B0FQFTV1NP?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0FQFTV1NP
+            - cell "4.7 4.7 out of 5 stars (769)" [ref=e1060]:
+              - generic [ref=e1062]:
+                - text: "4.7"
+                - generic [ref=e1064]: 4.7 out of 5 stars
+                - link "(769)" [ref=e1065] [cursor=pointer]:
+                  - /url: /product-reviews/B0FQFYXCC4?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0FQFYXCC4
+            - cell "4.3 4.3 out of 5 stars (177)" [ref=e1066]:
+              - generic [ref=e1068]:
+                - text: "4.3"
+                - generic [ref=e1070]: 4.3 out of 5 stars
+                - link "(177)" [ref=e1071] [cursor=pointer]:
+                  - /url: /product-reviews/B0GQVJCHGD?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0GQVJCHGD
+            - cell "4.5 4.5 out of 5 stars (2,777)" [ref=e1072]:
+              - generic [ref=e1074]:
+                - text: "4.5"
+                - generic [ref=e1076]: 4.5 out of 5 stars
+                - link "(2,777)" [ref=e1077] [cursor=pointer]:
+                  - /url: /product-reviews/B0DGJ7TGDR?ref=amzdv_ucc_dp_rvw_B0HJB7MQ97_B0DGJ7TGDR
+          - row "FINISH Burgundy | Glacier | Silver | Black Burgundy | Glacier | Silver | Black Sky Blue | Light Gold | Cloud White | Space Black Lavender | Sage | Mist Blue | White | Black Soft Pink | White | Black Ultramarine | Teal | Pink | White | Black" [ref=e1078]:
+            - rowheader "FINISH" [ref=e1079]:
+              - generic [ref=e1080]: FINISH
+            - cell "Burgundy | Glacier | Silver | Black" [ref=e1081]:
+              - generic [ref=e1082]: Burgundy | Glacier | Silver | Black
+            - cell "Burgundy | Glacier | Silver | Black" [ref=e1083]:
+              - generic [ref=e1084]: Burgundy | Glacier | Silver | Black
+            - cell "Sky Blue | Light Gold | Cloud White | Space Black" [ref=e1085]:
+              - generic [ref=e1086]: Sky Blue | Light Gold | Cloud White | Space Black
+            - cell "Lavender | Sage | Mist Blue | White | Black" [ref=e1087]:
+              - generic [ref=e1088]: Lavender | Sage | Mist Blue | White | Black
+            - cell "Soft Pink | White | Black" [ref=e1089]:
+              - generic [ref=e1090]: Soft Pink | White | Black
+            - cell "Ultramarine | Teal | Pink | White | Black" [ref=e1091]:
+              - generic [ref=e1092]: Ultramarine | Teal | Pink | White | Black
+          - 'row "DISPLAY: SCREEN SIZE 17.42cm 15.93cm 16.63cm 15.93cm 15.40cm 15.54cm" [ref=e1093]':
+            - 'rowheader "DISPLAY: SCREEN SIZE" [ref=e1094]':
+              - generic [ref=e1095]: "DISPLAY: SCREEN SIZE"
+            - cell "17.42cm" [ref=e1096]:
+              - generic [ref=e1097]: 17.42cm
+            - cell "15.93cm" [ref=e1098]:
+              - generic [ref=e1099]: 15.93cm
+            - cell "16.63cm" [ref=e1100]:
+              - generic [ref=e1101]: 16.63cm
+            - cell "15.93cm" [ref=e1102]:
+              - generic [ref=e1103]: 15.93cm
+            - cell "15.40cm" [ref=e1104]:
+              - generic [ref=e1105]: 15.40cm
+            - cell "15.54cm" [ref=e1106]:
+              - generic [ref=e1107]: 15.54cm
+          - 'row "DISPLAY: RETINA (6.9″) Super Retina XDR display (6.3″) Super Retina XDR display (6.3″) Super Retina XDR display (6.3″) Super Retina XDR display (6.1″) Super Retina XDR display (6.1″) Super Retina XDR display" [ref=e1108]':
+            - 'rowheader "DISPLAY: RETINA" [ref=e1109]':
+              - generic [ref=e1110]: "DISPLAY: RETINA"
+            - cell "(6.9″) Super Retina XDR display" [ref=e1111]:
+              - generic [ref=e1112]: (6.9″) Super Retina XDR display
+            - cell "(6.3″) Super Retina XDR display" [ref=e1113]:
+              - generic [ref=e1114]: (6.3″) Super Retina XDR display
+            - cell "(6.3″) Super Retina XDR display" [ref=e1115]:
+              - generic [ref=e1116]: (6.3″) Super Retina XDR display
+            - cell "(6.3″) Super Retina XDR display" [ref=e1117]:
+              - generic [ref=e1118]: (6.3″) Super Retina XDR display
+            - cell "(6.1″) Super Retina XDR display" [ref=e1119]:
+              - generic [ref=e1120]: (6.1″) Super Retina XDR display
+            - cell "(6.1″) Super Retina XDR display" [ref=e1121]:
+              - generic [ref=e1122]: (6.1″) Super Retina XDR display
+          - 'row "DISPLAY: RETINA OUTER ✗ ✗ ✗ ✗ ✗ ✗" [ref=e1123]':
+            - 'rowheader "DISPLAY: RETINA OUTER" [ref=e1124]':
+              - generic [ref=e1125]: "DISPLAY: RETINA OUTER"
+            - cell "✗" [ref=e1126]:
+              - generic [ref=e1127]: ✗
+            - cell "✗" [ref=e1128]:
+              - generic [ref=e1129]: ✗
+            - cell "✗" [ref=e1130]:
+              - generic [ref=e1131]: ✗
+            - cell "✗" [ref=e1132]:
+              - generic [ref=e1133]: ✗
+            - cell "✗" [ref=e1134]:
+              - generic [ref=e1135]: ✗
+            - cell "✗" [ref=e1136]:
+              - generic [ref=e1137]: ✗
+          - 'row "DISPLAY: PROMOTION ProMotion technology ProMotion technology ProMotion technology ProMotion technology ✗ ✗" [ref=e1138]':
+            - 'rowheader "DISPLAY: PROMOTION" [ref=e1139]':
+              - generic [ref=e1140]: "DISPLAY: PROMOTION"
+            - cell "ProMotion technology" [ref=e1141]:
+              - generic [ref=e1142]: ProMotion technology
+            - cell "ProMotion technology" [ref=e1143]:
+              - generic [ref=e1144]: ProMotion technology
+            - cell "ProMotion technology" [ref=e1145]:
+              - generic [ref=e1146]: ProMotion technology
+            - cell "ProMotion technology" [ref=e1147]:
+              - generic [ref=e1148]: ProMotion technology
+            - cell "✗" [ref=e1149]:
+              - generic [ref=e1150]: ✗
+            - cell "✗" [ref=e1151]:
+              - generic [ref=e1152]: ✗
+          - 'row "DISPLAY: ALWAYS-ON Always-On display Always-On display Always-On display Always-On display ✗ ✗" [ref=e1153]':
+            - 'rowheader "DISPLAY: ALWAYS-ON" [ref=e1154]':
+              - generic [ref=e1155]: "DISPLAY: ALWAYS-ON"
+            - cell "Always-On display" [ref=e1156]:
+              - generic [ref=e1157]: Always-On display
+            - cell "Always-On display" [ref=e1158]:
+              - generic [ref=e1159]: Always-On display
+            - cell "Always-On display" [ref=e1160]:
+              - generic [ref=e1161]: Always-On display
+            - cell "Always-On display" [ref=e1162]:
+              - generic [ref=e1163]: Always-On display
+            - cell "✗" [ref=e1164]:
+              - generic [ref=e1165]: ✗
+            - cell "✗" [ref=e1166]:
+              - generic [ref=e1167]: ✗
+          - 'row "DISPLAY: DYNAMIC ISLAND Dynamic Island Dynamic Island Dynamic Island Dynamic Island ✗ Dynamic Island" [ref=e1168]':
+            - 'rowheader "DISPLAY: DYNAMIC ISLAND" [ref=e1169]':
+              - generic [ref=e1170]: "DISPLAY: DYNAMIC ISLAND"
+            - cell "Dynamic Island" [ref=e1171]:
+              - generic [ref=e1172]: Dynamic Island
+            - cell "Dynamic Island" [ref=e1173]:
+              - generic [ref=e1174]: Dynamic Island
+            - cell "Dynamic Island" [ref=e1175]:
+              - generic [ref=e1176]: Dynamic Island
+            - cell "Dynamic Island" [ref=e1177]:
+              - generic [ref=e1178]: Dynamic Island
+            - cell "✗" [ref=e1179]:
+              - generic [ref=e1180]: ✗
+            - cell "Dynamic Island" [ref=e1181]:
+              - generic [ref=e1182]: Dynamic Island
+          - 'row "DESIGN: MATERIAL Aluminium unibody Aluminium unibody Titanium frame Aluminium frame Aluminium frame Aluminium frame" [ref=e1183]':
+            - 'rowheader "DESIGN: MATERIAL" [ref=e1184]':
+              - generic [ref=e1185]: "DESIGN: MATERIAL"
+            - cell "Aluminium unibody" [ref=e1186]:
+              - generic [ref=e1187]: Aluminium unibody
+            - cell "Aluminium unibody" [ref=e1188]:
+              - generic [ref=e1189]: Aluminium unibody
+            - cell "Titanium frame" [ref=e1190]:
+              - generic [ref=e1191]: Titanium frame
+            - cell "Aluminium frame" [ref=e1192]:
+              - generic [ref=e1193]: Aluminium frame
+            - cell "Aluminium frame" [ref=e1194]:
+              - generic [ref=e1195]: Aluminium frame
+            - cell "Aluminium frame" [ref=e1196]:
+              - generic [ref=e1197]: Aluminium frame
+          - 'row "DESIGN: BUTTONS Action button Action button Action button Action button Action button Action button" [ref=e1198]':
+            - 'rowheader "DESIGN: BUTTONS" [ref=e1199]':
+              - generic [ref=e1200]: "DESIGN: BUTTONS"
+            - cell "Action button" [ref=e1201]:
+              - generic [ref=e1202]: Action button
+            - cell "Action button" [ref=e1203]:
+              - generic [ref=e1204]: Action button
+            - cell "Action button" [ref=e1205]:
+              - generic [ref=e1206]: Action button
+            - cell "Action button" [ref=e1207]:
+              - generic [ref=e1208]: Action button
+            - cell "Action button" [ref=e1209]:
+              - generic [ref=e1210]: Action button
+            - cell "Action button" [ref=e1211]:
+              - generic [ref=e1212]: Action button
+          - 'row "DESIGN: CAMERA CONTROL Camera Control for faster access to photo and video tools Camera Control for faster access to photo and video tools Camera Control for faster access to photo and video tools Camera Control for faster access to photo and video tools ✗ Camera Control for faster access to photo and video tools" [ref=e1213]':
+            - 'rowheader "DESIGN: CAMERA CONTROL" [ref=e1214]':
+              - generic [ref=e1215]: "DESIGN: CAMERA CONTROL"
+            - cell "Camera Control for faster access to photo and video tools" [ref=e1216]:
+              - generic [ref=e1217]: Camera Control for faster access to photo and video tools
+            - cell "Camera Control for faster access to photo and video tools" [ref=e1218]:
+              - generic [ref=e1219]: Camera Control for faster access to photo and video tools
+            - cell "Camera Control for faster access to photo and video tools" [ref=e1220]:
+              - generic [ref=e1221]: Camera Control for faster access to photo and video tools
+            - cell "Camera Control for faster access to photo and video tools" [ref=e1222]:
+              - generic [ref=e1223]: Camera Control for faster access to photo and video tools
+            - cell "✗" [ref=e1224]:
+              - generic [ref=e1225]: ✗
+            - cell "Camera Control for faster access to photo and video tools" [ref=e1226]:
+              - generic [ref=e1227]: Camera Control for faster access to photo and video tools
+          - 'row "DURABILITY: CERAMIC SHIELD Ceramic Shield 2 front, 3x better scratch resistance Ceramic Shield 2 front, 3x better scratch resistance Ceramic Shield 2 front, 3x better scratch resistance Ceramic Shield 2 front, 3x better scratch resistance Ceramic Shield 2 front, 3x better scratch resistance Ceramic Shield front" [ref=e1228]':
+            - 'rowheader "DURABILITY: CERAMIC SHIELD" [ref=e1229]':
+              - generic [ref=e1230]: "DURABILITY: CERAMIC SHIELD"
+            - cell "Ceramic Shield 2 front, 3x better scratch resistance" [ref=e1231]:
+              - generic [ref=e1232]: Ceramic Shield 2 front, 3x better scratch resistance
+            - cell "Ceramic Shield 2 front, 3x better scratch resistance" [ref=e1233]:
+              - generic [ref=e1234]: Ceramic Shield 2 front, 3x better scratch resistance
+            - cell "Ceramic Shield 2 front, 3x better scratch resistance" [ref=e1235]:
+              - generic [ref=e1236]: Ceramic Shield 2 front, 3x better scratch resistance
+            - cell "Ceramic Shield 2 front, 3x better scratch resistance" [ref=e1237]:
+              - generic [ref=e1238]: Ceramic Shield 2 front, 3x better scratch resistance
+            - cell "Ceramic Shield 2 front, 3x better scratch resistance" [ref=e1239]:
+              - generic [ref=e1240]: Ceramic Shield 2 front, 3x better scratch resistance
+            - cell "Ceramic Shield front" [ref=e1241]:
+              - generic [ref=e1242]: Ceramic Shield front
+          - 'row "DURABILITY: DESIGN Ceramic Shield back Ceramic Shield back Ceramic Shield back ✗ ✗ ✗" [ref=e1243]':
+            - 'rowheader "DURABILITY: DESIGN" [ref=e1244]':
+              - generic [ref=e1245]: "DURABILITY: DESIGN"
+            - cell "Ceramic Shield back" [ref=e1246]:
+              - generic [ref=e1247]: Ceramic Shield back
+            - cell "Ceramic Shield back" [ref=e1248]:
+              - generic [ref=e1249]: Ceramic Shield back
+            - cell "Ceramic Shield back" [ref=e1250]:
+              - generic [ref=e1251]: Ceramic Shield back
+            - cell "✗" [ref=e1252]:
+              - generic [ref=e1253]: ✗
+            - cell "✗" [ref=e1254]:
+              - generic [ref=e1255]: ✗
+            - cell "✗" [ref=e1256]:
+              - generic [ref=e1257]: ✗
+          - 'row "DURABILITY: WATER RESISTANT Water resistant to a depth of 6 metres for up to 30 minutes Water resistant to a depth of 6 metres for up to 30 minutes Water resistant to a depth of 6 metres for up to 30 minutes Water resistant to a depth of 6 metres for up to 30 minutes Water resistant to a depth of 6 metres for up to 30 minutes Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1258]':
+            - 'rowheader "DURABILITY: WATER RESISTANT" [ref=e1259]':
+              - generic [ref=e1260]: "DURABILITY: WATER RESISTANT"
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1261]:
+              - generic [ref=e1262]: Water resistant to a depth of 6 metres for up to 30 minutes
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1263]:
+              - generic [ref=e1264]: Water resistant to a depth of 6 metres for up to 30 minutes
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1265]:
+              - generic [ref=e1266]: Water resistant to a depth of 6 metres for up to 30 minutes
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1267]:
+              - generic [ref=e1268]: Water resistant to a depth of 6 metres for up to 30 minutes
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1269]:
+              - generic [ref=e1270]: Water resistant to a depth of 6 metres for up to 30 minutes
+            - cell "Water resistant to a depth of 6 metres for up to 30 minutes" [ref=e1271]:
+              - generic [ref=e1272]: Water resistant to a depth of 6 metres for up to 30 minutes
+          - 'row "PROCESSOR: CHIP A20 Pro chip A20 Pro chip A19 Pro chip A19 chip A19 chip A18 chip" [ref=e1273]':
+            - 'rowheader "PROCESSOR: CHIP" [ref=e1274]':
+              - generic [ref=e1275]: "PROCESSOR: CHIP"
+            - cell "A20 Pro chip" [ref=e1276]:
+              - generic [ref=e1277]: A20 Pro chip
+            - cell "A20 Pro chip" [ref=e1278]:
+              - generic [ref=e1279]: A20 Pro chip
+            - cell "A19 Pro chip" [ref=e1280]:
+              - generic [ref=e1281]: A19 Pro chip
+            - cell "A19 chip" [ref=e1282]:
+              - generic [ref=e1283]: A19 chip
+            - cell "A19 chip" [ref=e1284]:
+              - generic [ref=e1285]: A19 chip
+            - cell "A18 chip" [ref=e1286]:
+              - generic [ref=e1287]: A18 chip
+          - 'row "PROCESSOR: CPU 6-core CPU 6-core CPU 6-core CPU 6-core CPU 6-core CPU 6-core CPU" [ref=e1288]':
+            - 'rowheader "PROCESSOR: CPU" [ref=e1289]':
+              - generic [ref=e1290]: "PROCESSOR: CPU"
+            - cell "6-core CPU" [ref=e1291]:
+              - generic [ref=e1292]: 6-core CPU
+            - cell "6-core CPU" [ref=e1293]:
+              - generic [ref=e1294]: 6-core CPU
+            - cell "6-core CPU" [ref=e1295]:
+              - generic [ref=e1296]: 6-core CPU
+            - cell "6-core CPU" [ref=e1297]:
+              - generic [ref=e1298]: 6-core CPU
+            - cell "6-core CPU" [ref=e1299]:
+              - generic [ref=e1300]: 6-core CPU
+            - cell "6-core CPU" [ref=e1301]:
+              - generic [ref=e1302]: 6-core CPU
+          - 'row "PROCESSOR: GPU 7-core GPU with Neural Accelerators 7-core GPU with Neural Accelerators 5-core GPU with Neural Accelerators 5-core GPU with Neural Accelerators 4-core GPU with Neural Accelerators 5-core GPU" [ref=e1303]':
+            - 'rowheader "PROCESSOR: GPU" [ref=e1304]':
+              - generic [ref=e1305]: "PROCESSOR: GPU"
+            - cell "7-core GPU with Neural Accelerators" [ref=e1306]:
+              - generic [ref=e1307]: 7-core GPU with Neural Accelerators
+            - cell "7-core GPU with Neural Accelerators" [ref=e1308]:
+              - generic [ref=e1309]: 7-core GPU with Neural Accelerators
+            - cell "5-core GPU with Neural Accelerators" [ref=e1310]:
+              - generic [ref=e1311]: 5-core GPU with Neural Accelerators
+            - cell "5-core GPU with Neural Accelerators" [ref=e1312]:
+              - generic [ref=e1313]: 5-core GPU with Neural Accelerators
+            - cell "4-core GPU with Neural Accelerators" [ref=e1314]:
+              - generic [ref=e1315]: 4-core GPU with Neural Accelerators
+            - cell "5-core GPU" [ref=e1316]:
+              - generic [ref=e1317]: 5-core GPU
+          - 'row "PROCESSOR: ENGINE Dual 16-core Neural Engine Dual 16-core Neural Engine 16-core Neural Engine 16-core Neural Engine 16-core Neural Engine 16-core Neural Engine" [ref=e1318]':
+            - 'rowheader "PROCESSOR: ENGINE" [ref=e1319]':
+              - generic [ref=e1320]: "PROCESSOR: ENGINE"
+            - cell "Dual 16-core Neural Engine" [ref=e1321]:
+              - generic [ref=e1322]: Dual 16-core Neural Engine
+            - cell "Dual 16-core Neural Engine" [ref=e1323]:
+              - generic [ref=e1324]: Dual 16-core Neural Engine
+            - cell "16-core Neural Engine" [ref=e1325]:
+              - generic [ref=e1326]: 16-core Neural Engine
+            - cell "16-core Neural Engine" [ref=e1327]:
+              - generic [ref=e1328]: 16-core Neural Engine
+            - cell "16-core Neural Engine" [ref=e1329]:
+              - generic [ref=e1330]: 16-core Neural Engine
+            - cell "16-core Neural Engine" [ref=e1331]:
+              - generic [ref=e1332]: 16-core Neural Engine
+          - 'row "PROCESSOR: RAY TRACING Hardware-accelerated ray tracing Hardware-accelerated ray tracing Hardware-accelerated ray tracing Hardware-accelerated ray tracing Hardware-accelerated ray tracing Hardware-accelerated ray tracing" [ref=e1333]':
+            - 'rowheader "PROCESSOR: RAY TRACING" [ref=e1334]':
+              - generic [ref=e1335]: "PROCESSOR: RAY TRACING"
+            - cell "Hardware-accelerated ray tracing" [ref=e1336]:
+              - generic [ref=e1337]: Hardware-accelerated ray tracing
+            - cell "Hardware-accelerated ray tracing" [ref=e1338]:
+              - generic [ref=e1339]: Hardware-accelerated ray tracing
+            - cell "Hardware-accelerated ray tracing" [ref=e1340]:
+              - generic [ref=e1341]: Hardware-accelerated ray tracing
+            - cell "Hardware-accelerated ray tracing" [ref=e1342]:
+              - generic [ref=e1343]: Hardware-accelerated ray tracing
+            - cell "Hardware-accelerated ray tracing" [ref=e1344]:
+              - generic [ref=e1345]: Hardware-accelerated ray tracing
+            - cell "Hardware-accelerated ray tracing" [ref=e1346]:
+              - generic [ref=e1347]: Hardware-accelerated ray tracing
+          - 'row "BATTERY: INNER Up to 43 hours video playback Up to 34 hours video playback Up to 27 hours video playback Up to 30 hours video playback Up to 26 hours video playback Up to 22 hours video playback" [ref=e1348]':
+            - 'rowheader "BATTERY: INNER" [ref=e1349]':
+              - generic [ref=e1350]: "BATTERY: INNER"
+            - cell "Up to 43 hours video playback" [ref=e1351]:
+              - generic [ref=e1352]: Up to 43 hours video playback
+            - cell "Up to 34 hours video playback" [ref=e1353]:
+              - generic [ref=e1354]: Up to 34 hours video playback
+            - cell "Up to 27 hours video playback" [ref=e1355]:
+              - generic [ref=e1356]: Up to 27 hours video playback
+            - cell "Up to 30 hours video playback" [ref=e1357]:
+              - generic [ref=e1358]: Up to 30 hours video playback
+            - cell "Up to 26 hours video playback" [ref=e1359]:
+              - generic [ref=e1360]: Up to 26 hours video playback
+            - cell "Up to 22 hours video playback" [ref=e1361]:
+              - generic [ref=e1362]: Up to 22 hours video playback
+          - 'row "BATTERY: OUTER ✗ ✗ ✗ ✗ ✗ ✗" [ref=e1363]':
+            - 'rowheader "BATTERY: OUTER" [ref=e1364]':
+              - generic [ref=e1365]: "BATTERY: OUTER"
+            - cell "✗" [ref=e1366]:
+              - generic [ref=e1367]: ✗
+            - cell "✗" [ref=e1368]:
+              - generic [ref=e1369]: ✗
+            - cell "✗" [ref=e1370]:
+              - generic [ref=e1371]: ✗
+            - cell "✗" [ref=e1372]:
+              - generic [ref=e1373]: ✗
+            - cell "✗" [ref=e1374]:
+              - generic [ref=e1375]: ✗
+            - cell "✗" [ref=e1376]:
+              - generic [ref=e1377]: ✗
+          - 'row "FRONT CAMERA: CAMERA TYPE 18MP Center Stage front camera 18MP Center Stage front camera 18MP Center Stage front camera 18MP Center Stage front camera 12MP TrueDepth camera 12MP TrueDepth camera" [ref=e1378]':
+            - 'rowheader "FRONT CAMERA: CAMERA TYPE" [ref=e1379]':
+              - generic [ref=e1380]: "FRONT CAMERA: CAMERA TYPE"
+            - cell "18MP Center Stage front camera" [ref=e1381]:
+              - generic [ref=e1382]: 18MP Center Stage front camera
+            - cell "18MP Center Stage front camera" [ref=e1383]:
+              - generic [ref=e1384]: 18MP Center Stage front camera
+            - cell "18MP Center Stage front camera" [ref=e1385]:
+              - generic [ref=e1386]: 18MP Center Stage front camera
+            - cell "18MP Center Stage front camera" [ref=e1387]:
+              - generic [ref=e1388]: 18MP Center Stage front camera
+            - cell "12MP TrueDepth camera" [ref=e1389]:
+              - generic [ref=e1390]: 12MP TrueDepth camera
+            - cell "12MP TrueDepth camera" [ref=e1391]:
+              - generic [ref=e1392]: 12MP TrueDepth camera
+          - 'row "FRONT CAMERA: TAP Tap to zoom and rotate Tap to zoom and rotate Tap to zoom and rotate Tap to zoom and rotate Tap to zoom Tap to zoom" [ref=e1393]':
+            - 'rowheader "FRONT CAMERA: TAP" [ref=e1394]':
+              - generic [ref=e1395]: "FRONT CAMERA: TAP"
+            - cell "Tap to zoom and rotate" [ref=e1396]:
+              - generic [ref=e1397]: Tap to zoom and rotate
+            - cell "Tap to zoom and rotate" [ref=e1398]:
+              - generic [ref=e1399]: Tap to zoom and rotate
+            - cell "Tap to zoom and rotate" [ref=e1400]:
+              - generic [ref=e1401]: Tap to zoom and rotate
+            - cell "Tap to zoom and rotate" [ref=e1402]:
+              - generic [ref=e1403]: Tap to zoom and rotate
+            - cell "Tap to zoom" [ref=e1404]:
+              - generic [ref=e1405]: Tap to zoom
+            - cell "Tap to zoom" [ref=e1406]:
+              - generic [ref=e1407]: Tap to zoom
+          - 'row "FRONT CAMERA: CENTRE STAGE PHOTOS Centre Stage for photos Centre Stage for photos Centre Stage for photos Centre Stage for photos ✗ ✗" [ref=e1408]':
+            - 'rowheader "FRONT CAMERA: CENTRE STAGE PHOTOS" [ref=e1409]':
+              - generic [ref=e1410]: "FRONT CAMERA: CENTRE STAGE PHOTOS"
+            - cell "Centre Stage for photos" [ref=e1411]:
+              - generic [ref=e1412]: Centre Stage for photos
+            - cell "Centre Stage for photos" [ref=e1413]:
+              - generic [ref=e1414]: Centre Stage for photos
+            - cell "Centre Stage for photos" [ref=e1415]:
+              - generic [ref=e1416]: Centre Stage for photos
+            - cell "Centre Stage for photos" [ref=e1417]:
+              - generic [ref=e1418]: Centre Stage for photos
+            - cell "✗" [ref=e1419]:
+              - generic [ref=e1420]: ✗
+            - cell "✗" [ref=e1421]:
+              - generic [ref=e1422]: ✗
+          - 'row "FRONT CAMERA: STABILISED VIDEO Ultra-stabilised video Ultra-stabilised video Ultra-stabilised video Ultra-stabilised video ✗ ✗" [ref=e1423]':
+            - 'rowheader "FRONT CAMERA: STABILISED VIDEO" [ref=e1424]':
+              - generic [ref=e1425]: "FRONT CAMERA: STABILISED VIDEO"
+            - cell "Ultra-stabilised video" [ref=e1426]:
+              - generic [ref=e1427]: Ultra-stabilised video
+            - cell "Ultra-stabilised video" [ref=e1428]:
+              - generic [ref=e1429]: Ultra-stabilised video
+            - cell "Ultra-stabilised video" [ref=e1430]:
+              - generic [ref=e1431]: Ultra-stabilised video
+            - cell "Ultra-stabilised video" [ref=e1432]:
+              - generic [ref=e1433]: Ultra-stabilised video
+            - cell "✗" [ref=e1434]:
+              - generic [ref=e1435]: ✗
+            - cell "✗" [ref=e1436]:
+              - generic [ref=e1437]: ✗
+          - 'row "FRONT CAMERA: DUAL CAPTURE Dual Capture Dual Capture Dual Capture Dual Capture ✗ ✗" [ref=e1438]':
+            - 'rowheader "FRONT CAMERA: DUAL CAPTURE" [ref=e1439]':
+              - generic [ref=e1440]: "FRONT CAMERA: DUAL CAPTURE"
+            - cell "Dual Capture" [ref=e1441]:
+              - generic [ref=e1442]: Dual Capture
+            - cell "Dual Capture" [ref=e1443]:
+              - generic [ref=e1444]: Dual Capture
+            - cell "Dual Capture" [ref=e1445]:
+              - generic [ref=e1446]: Dual Capture
+            - cell "Dual Capture" [ref=e1447]:
+              - generic [ref=e1448]: Dual Capture
+            - cell "✗" [ref=e1449]:
+              - generic [ref=e1450]: ✗
+            - cell "✗" [ref=e1451]:
+              - generic [ref=e1452]: ✗
+          - 'row "FRONT CAMERA: CENTRE STAGE VIDEO CALLS Centre Stage for video calls Centre Stage for video calls Centre Stage for video calls Centre Stage for video calls ✗ ✗" [ref=e1453]':
+            - 'rowheader "FRONT CAMERA: CENTRE STAGE VIDEO CALLS" [ref=e1454]':
+              - generic [ref=e1455]: "FRONT CAMERA: CENTRE STAGE VIDEO CALLS"
+            - cell "Centre Stage for video calls" [ref=e1456]:
+              - generic [ref=e1457]: Centre Stage for video calls
+            - cell "Centre Stage for video calls" [ref=e1458]:
+              - generic [ref=e1459]: Centre Stage for video calls
+            - cell "Centre Stage for video calls" [ref=e1460]:
+              - generic [ref=e1461]: Centre Stage for video calls
+            - cell "Centre Stage for video calls" [ref=e1462]:
+              - generic [ref=e1463]: Centre Stage for video calls
+            - cell "✗" [ref=e1464]:
+              - generic [ref=e1465]: ✗
+            - cell "✗" [ref=e1466]:
+              - generic [ref=e1467]: ✗
+          - 'row "FRONT CAMERA: FACETIME ✗ ✗ ✗ ✗ ✗ ✗" [ref=e1468]':
+            - 'rowheader "FRONT CAMERA: FACETIME" [ref=e1469]':
+              - generic [ref=e1470]: "FRONT CAMERA: FACETIME"
+            - cell "✗" [ref=e1471]:
+              - generic [ref=e1472]: ✗
+            - cell "✗" [ref=e1473]:
+              - generic [ref=e1474]: ✗
+            - cell "✗" [ref=e1475]:
+              - generic [ref=e1476]: ✗
+            - cell "✗" [ref=e1477]:
+              - generic [ref=e1478]: ✗
+            - cell "✗" [ref=e1479]:
+              - generic [ref=e1480]: ✗
+            - cell "✗" [ref=e1481]:
+              - generic [ref=e1482]: ✗
+          - 'row "REAR CAMERAS: SYSTEM 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto 48MP Fusion camera system 48MP Fusion Main 48MP Dual Fusion camera system 48MP Fusion Main 48MP Fusion Ultra Wide 48MP Fusion camera system 48MP Fusion Main Advanced dual-camera system 48MP Fusion Main 12MP Ultra Wide" [ref=e1483]':
+            - 'rowheader "REAR CAMERAS: SYSTEM" [ref=e1484]':
+              - generic [ref=e1485]: "REAR CAMERAS: SYSTEM"
+            - cell "48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto" [ref=e1486]:
+              - generic [ref=e1487]: 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto
+            - cell "48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto" [ref=e1488]:
+              - generic [ref=e1489]: 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture 48MP Fusion Ultra Wide 48MP Fusion Telephoto
+            - cell "48MP Fusion camera system 48MP Fusion Main" [ref=e1490]:
+              - generic [ref=e1491]: 48MP Fusion camera system 48MP Fusion Main
+            - cell "48MP Dual Fusion camera system 48MP Fusion Main 48MP Fusion Ultra Wide" [ref=e1492]:
+              - generic [ref=e1493]: 48MP Dual Fusion camera system 48MP Fusion Main 48MP Fusion Ultra Wide
+            - cell "48MP Fusion camera system 48MP Fusion Main" [ref=e1494]:
+              - generic [ref=e1495]: 48MP Fusion camera system 48MP Fusion Main
+            - cell "Advanced dual-camera system 48MP Fusion Main 12MP Ultra Wide" [ref=e1496]:
+              - generic [ref=e1497]: Advanced dual-camera system 48MP Fusion Main 12MP Ultra Wide
+          - 'row "REAR CAMERAS: PRO CONTROLS Pro controls Pro controls ✗ ✗ ✗ ✗" [ref=e1498]':
+            - 'rowheader "REAR CAMERAS: PRO CONTROLS" [ref=e1499]':
+              - generic [ref=e1500]: "REAR CAMERAS: PRO CONTROLS"
+            - cell "Pro controls" [ref=e1501]:
+              - generic [ref=e1502]: Pro controls
+            - cell "Pro controls" [ref=e1503]:
+              - generic [ref=e1504]: Pro controls
+            - cell "✗" [ref=e1505]:
+              - generic [ref=e1506]: ✗
+            - cell "✗" [ref=e1507]:
+              - generic [ref=e1508]: ✗
+            - cell "✗" [ref=e1509]:
+              - generic [ref=e1510]: ✗
+            - cell "✗" [ref=e1511]:
+              - generic [ref=e1512]: ✗
+          - 'row "REAR CAMERAS: SUPER HIGH RESOLUTION Super-high-resolution photos (24MP and 48MP) Super-high-resolution photos (24MP and 48MP) Super-high-resolution photos (24MP and 48MP) Super-high-resolution photos (24MP and 48MP) Super-high-resolution photos (24MP and 48MP) Super-high-resolution photos (24MP and 48MP)" [ref=e1513]':
+            - 'rowheader "REAR CAMERAS: SUPER HIGH RESOLUTION" [ref=e1514]':
+              - generic [ref=e1515]: "REAR CAMERAS: SUPER HIGH RESOLUTION"
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1516]:
+              - generic [ref=e1517]: Super-high-resolution photos (24MP and 48MP)
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1518]:
+              - generic [ref=e1519]: Super-high-resolution photos (24MP and 48MP)
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1520]:
+              - generic [ref=e1521]: Super-high-resolution photos (24MP and 48MP)
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1522]:
+              - generic [ref=e1523]: Super-high-resolution photos (24MP and 48MP)
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1524]:
+              - generic [ref=e1525]: Super-high-resolution photos (24MP and 48MP)
+            - cell "Super-high-resolution photos (24MP and 48MP)" [ref=e1526]:
+              - generic [ref=e1527]: Super-high-resolution photos (24MP and 48MP)
+          - 'row "REAR CAMERAS: SMART TAKE ✗ ✗ ✗ ✗ ✗ ✗" [ref=e1528]':
+            - 'rowheader "REAR CAMERAS: SMART TAKE" [ref=e1529]':
+              - generic [ref=e1530]: "REAR CAMERAS: SMART TAKE"
+            - cell "✗" [ref=e1531]:
+              - generic [ref=e1532]: ✗
+            - cell "✗" [ref=e1533]:
+              - generic [ref=e1534]: ✗
+            - cell "✗" [ref=e1535]:
+              - generic [ref=e1536]: ✗
+            - cell "✗" [ref=e1537]:
+              - generic [ref=e1538]: ✗
+            - cell "✗" [ref=e1539]:
+              - generic [ref=e1540]: ✗
+            - cell "✗" [ref=e1541]:
+              - generic [ref=e1542]: ✗
+          - 'row "REAR CAMERAS: DUO ✗ ✗ ✗ ✗ ✗ ✗" [ref=e1543]':
+            - 'rowheader "REAR CAMERAS: DUO" [ref=e1544]':
+              - generic [ref=e1545]: "REAR CAMERAS: DUO"
+            - cell "✗" [ref=e1546]:
+              - generic [ref=e1547]: ✗
+            - cell "✗" [ref=e1548]:
+              - generic [ref=e1549]: ✗
+            - cell "✗" [ref=e1550]:
+              - generic [ref=e1551]: ✗
+            - cell "✗" [ref=e1552]:
+              - generic [ref=e1553]: ✗
+            - cell "✗" [ref=e1554]:
+              - generic [ref=e1555]: ✗
+            - cell "✗" [ref=e1556]:
+              - generic [ref=e1557]: ✗
+          - 'row "REAR CAMERAS: PHOTOGRAPHIC STYLES Photographic Styles 3 Photographic Styles 3 Photographic Styles 2 Photographic Styles 2 Photographic Styles Photographic Styles 2" [ref=e1558]':
+            - 'rowheader "REAR CAMERAS: PHOTOGRAPHIC STYLES" [ref=e1559]':
+              - generic [ref=e1560]: "REAR CAMERAS: PHOTOGRAPHIC STYLES"
+            - cell "Photographic Styles 3" [ref=e1561]:
+              - generic [ref=e1562]: Photographic Styles 3
+            - cell "Photographic Styles 3" [ref=e1563]:
+              - generic [ref=e1564]: Photographic Styles 3
+            - cell "Photographic Styles 2" [ref=e1565]:
+              - generic [ref=e1566]: Photographic Styles 2
+            - cell "Photographic Styles 2" [ref=e1567]:
+              - generic [ref=e1568]: Photographic Styles 2
+            - cell "Photographic Styles" [ref=e1569]:
+              - generic [ref=e1570]: Photographic Styles
+            - cell "Photographic Styles 2" [ref=e1571]:
+              - generic [ref=e1572]: Photographic Styles 2
+          - 'row "REAR CAMERAS: DOLBY VISION Dolby Vision up to 4K at 120 fps Dolby Vision up to 4K at 120 fps Dolby Vision up to 4K at 60 fps Dolby Vision up to 4K at 60 fps Dolby Vision up to 4K at 60 fps Dolby Vision up to 4K at 60 fps" [ref=e1573]':
+            - 'rowheader "REAR CAMERAS: DOLBY VISION" [ref=e1574]':
+              - generic [ref=e1575]: "REAR CAMERAS: DOLBY VISION"
+            - cell "Dolby Vision up to 4K at 120 fps" [ref=e1576]:
+              - generic [ref=e1577]: Dolby Vision up to 4K at 120 fps
+            - cell "Dolby Vision up to 4K at 120 fps" [ref=e1578]:
+              - generic [ref=e1579]: Dolby Vision up to 4K at 120 fps
+            - cell "Dolby Vision up to 4K at 60 fps" [ref=e1580]:
+              - generic [ref=e1581]: Dolby Vision up to 4K at 60 fps
+            - cell "Dolby Vision up to 4K at 60 fps" [ref=e1582]:
+              - generic [ref=e1583]: Dolby Vision up to 4K at 60 fps
+            - cell "Dolby Vision up to 4K at 60 fps" [ref=e1584]:
+              - generic [ref=e1585]: Dolby Vision up to 4K at 60 fps
+            - cell "Dolby Vision up to 4K at 60 fps" [ref=e1586]:
+              - generic [ref=e1587]: Dolby Vision up to 4K at 60 fps
+          - 'row "REAR CAMERAS: SMART FOCUS Smart focus tracking Smart focus tracking ✗ ✗ ✗ ✗" [ref=e1588]':
+            - 'rowheader "REAR CAMERAS: SMART FOCUS" [ref=e1589]':
+              - generic [ref=e1590]: "REAR CAMERAS: SMART FOCUS"
+            - cell "Smart focus tracking" [ref=e1591]:
+              - generic [ref=e1592]: Smart focus tracking
+            - cell "Smart focus tracking" [ref=e1593]:
+              - generic [ref=e1594]: Smart focus tracking
+            - cell "✗" [ref=e1595]:
+              - generic [ref=e1596]: ✗
+            - cell "✗" [ref=e1597]:
+              - generic [ref=e1598]: ✗
+            - cell "✗" [ref=e1599]:
+              - generic [ref=e1600]: ✗
+            - cell "✗" [ref=e1601]:
+              - generic [ref=e1602]: ✗
+          - 'row "REAR CAMERAS: CINEMATIC MODE Cinematic mode effects from video Cinematic mode effects from video ✗ ✗ ✗ ✗" [ref=e1603]':
+            - 'rowheader "REAR CAMERAS: CINEMATIC MODE" [ref=e1604]':
+              - generic [ref=e1605]: "REAR CAMERAS: CINEMATIC MODE"
+            - cell "Cinematic mode effects from video" [ref=e1606]:
+              - generic [ref=e1607]: Cinematic mode effects from video
+            - cell "Cinematic mode effects from video" [ref=e1608]:
+              - generic [ref=e1609]: Cinematic mode effects from video
+            - cell "✗" [ref=e1610]:
+              - generic [ref=e1611]: ✗
+            - cell "✗" [ref=e1612]:
+              - generic [ref=e1613]: ✗
+            - cell "✗" [ref=e1614]:
+              - generic [ref=e1615]: ✗
+            - cell "✗" [ref=e1616]:
+              - generic [ref=e1617]: ✗
+          - 'row "REAR CAMERAS: LOW LIGHT Improved low-light video Improved low-light video ✗ ✗ ✗ ✗" [ref=e1618]':
+            - 'rowheader "REAR CAMERAS: LOW LIGHT" [ref=e1619]':
+              - generic [ref=e1620]: "REAR CAMERAS: LOW LIGHT"
+            - cell "Improved low-light video" [ref=e1621]:
+              - generic [ref=e1622]: Improved low-light video
+            - cell "Improved low-light video" [ref=e1623]:
+              - generic [ref=e1624]: Improved low-light video
+            - cell "✗" [ref=e1625]:
+              - generic [ref=e1626]: ✗
+            - cell "✗" [ref=e1627]:
+              - generic [ref=e1628]: ✗
+            - cell "✗" [ref=e1629]:
+              - generic [ref=e1630]: ✗
+            - cell "✗" [ref=e1631]:
+              - generic [ref=e1632]: ✗
+          - 'row "REAR CAMERAS: APPLE REFERENCE IMAGE Apple Reference Image (Fusion Main) Apple Reference Image (Fusion Main) ✗ ✗ ✗ ✗" [ref=e1633]':
+            - 'rowheader "REAR CAMERAS: APPLE REFERENCE IMAGE" [ref=e1634]':
+              - generic [ref=e1635]: "REAR CAMERAS: APPLE REFERENCE IMAGE"
+            - cell "Apple Reference Image (Fusion Main)" [ref=e1636]:
+              - generic [ref=e1637]: Apple Reference Image (Fusion Main)
+            - cell "Apple Reference Image (Fusion Main)" [ref=e1638]:
+              - generic [ref=e1639]: Apple Reference Image (Fusion Main)
+            - cell "✗" [ref=e1640]:
+              - generic [ref=e1641]: ✗
+            - cell "✗" [ref=e1642]:
+              - generic [ref=e1643]: ✗
+            - cell "✗" [ref=e1644]:
+              - generic [ref=e1645]: ✗
+            - cell "✗" [ref=e1646]:
+              - generic [ref=e1647]: ✗
+          - 'row "REAR CAMERAS: PORTRAITS Next-generation portraits with Focus and Depth Control Next-generation portraits with Focus and Depth Control Next-generation portraits with Focus and Depth Control Next-generation portraits with Focus and Depth Control Next-generation portraits with Focus and Depth Control Next-generation portraits with Focus and Depth Control" [ref=e1648]':
+            - 'rowheader "REAR CAMERAS: PORTRAITS" [ref=e1649]':
+              - generic [ref=e1650]: "REAR CAMERAS: PORTRAITS"
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1651]:
+              - generic [ref=e1652]: Next-generation portraits with Focus and Depth Control
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1653]:
+              - generic [ref=e1654]: Next-generation portraits with Focus and Depth Control
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1655]:
+              - generic [ref=e1656]: Next-generation portraits with Focus and Depth Control
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1657]:
+              - generic [ref=e1658]: Next-generation portraits with Focus and Depth Control
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1659]:
+              - generic [ref=e1660]: Next-generation portraits with Focus and Depth Control
+            - cell "Next-generation portraits with Focus and Depth Control" [ref=e1661]:
+              - generic [ref=e1662]: Next-generation portraits with Focus and Depth Control
+          - 'row "REAR CAMERAS: MACRO Macro photography Macro photography ✗ Macro photography ✗ Macro photography" [ref=e1663]':
+            - 'rowheader "REAR CAMERAS: MACRO" [ref=e1664]':
+              - generic [ref=e1665]: "REAR CAMERAS: MACRO"
+            - cell "Macro photography" [ref=e1666]:
+              - generic [ref=e1667]: Macro photography
+            - cell "Macro photography" [ref=e1668]:
+              - generic [ref=e1669]: Macro photography
+            - cell "✗" [ref=e1670]:
+              - generic [ref=e1671]: ✗
+            - cell "Macro photography" [ref=e1672]:
+              - generic [ref=e1673]: Macro photography
+            - cell "✗" [ref=e1674]:
+              - generic [ref=e1675]: ✗
+            - cell "Macro photography" [ref=e1676]:
+              - generic [ref=e1677]: Macro photography
+          - row "OPTICAL ZOOM 0.5x, 1x, 2x, 4x, 8x 0.5x, 1x, 2x, 4x, 8x 1x, 2x 0.5x, 1x, 2x 1x, 2x 0.5x, 1x, 2x" [ref=e1678]:
+            - rowheader "OPTICAL ZOOM" [ref=e1679]:
+              - generic [ref=e1680]: OPTICAL ZOOM
+            - cell "0.5x, 1x, 2x, 4x, 8x" [ref=e1681]:
+              - generic [ref=e1682]: 0.5x, 1x, 2x, 4x, 8x
+            - cell "0.5x, 1x, 2x, 4x, 8x" [ref=e1683]:
+              - generic [ref=e1684]: 0.5x, 1x, 2x, 4x, 8x
+            - cell "1x, 2x" [ref=e1685]:
+              - generic [ref=e1686]: 1x, 2x
+            - cell "0.5x, 1x, 2x" [ref=e1687]:
+              - generic [ref=e1688]: 0.5x, 1x, 2x
+            - cell "1x, 2x" [ref=e1689]:
+              - generic [ref=e1690]: 1x, 2x
+            - cell "0.5x, 1x, 2x" [ref=e1691]:
+              - generic [ref=e1692]: 0.5x, 1x, 2x
+          - row "VARIABLE APERTURE ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) ✗ ✗ ✗ ✗" [ref=e1693]:
+            - rowheader "VARIABLE APERTURE" [ref=e1694]:
+              - generic [ref=e1695]: VARIABLE APERTURE
+            - cell "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)" [ref=e1696]:
+              - generic [ref=e1697]: ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+            - cell "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)" [ref=e1698]:
+              - generic [ref=e1699]: ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main)
+            - cell "✗" [ref=e1700]:
+              - generic [ref=e1701]: ✗
+            - cell "✗" [ref=e1702]:
+              - generic [ref=e1703]: ✗
+            - cell "✗" [ref=e1704]:
+              - generic [ref=e1705]: ✗
+            - cell "✗" [ref=e1706]:
+              - generic [ref=e1707]: ✗
+          - row "APPLE INTELLIGENCE Apple Intelligence Apple Intelligence Apple Intelligence Apple Intelligence Apple Intelligence Apple Intelligence" [ref=e1708]:
+            - rowheader "APPLE INTELLIGENCE" [ref=e1709]:
+              - generic [ref=e1710]: APPLE INTELLIGENCE
+            - cell "Apple Intelligence" [ref=e1711]:
+              - generic [ref=e1712]: Apple Intelligence
+            - cell "Apple Intelligence" [ref=e1713]:
+              - generic [ref=e1714]: Apple Intelligence
+            - cell "Apple Intelligence" [ref=e1715]:
+              - generic [ref=e1716]: Apple Intelligence
+            - cell "Apple Intelligence" [ref=e1717]:
+              - generic [ref=e1718]: Apple Intelligence
+            - cell "Apple Intelligence" [ref=e1719]:
+              - generic [ref=e1720]: Apple Intelligence
+            - cell "Apple Intelligence" [ref=e1721]:
+              - generic [ref=e1722]: Apple Intelligence
+          - row "SIRI AI Siri AI Siri AI Siri AI Siri AI Siri AI Siri AI" [ref=e1723]:
+            - rowheader "SIRI AI" [ref=e1724]:
+              - generic [ref=e1725]: SIRI AI
+            - cell "Siri AI" [ref=e1726]:
+              - generic [ref=e1727]: Siri AI
+            - cell "Siri AI" [ref=e1728]:
+              - generic [ref=e1729]: Siri AI
+            - cell "Siri AI" [ref=e1730]:
+              - generic [ref=e1731]: Siri AI
+            - cell "Siri AI" [ref=e1732]:
+              - generic [ref=e1733]: Siri AI
+            - cell "Siri AI" [ref=e1734]:
+              - generic [ref=e1735]: Siri AI
+            - cell "Siri AI" [ref=e1736]:
+              - generic [ref=e1737]: Siri AI
+          - 'row "PEACE OF MIND: EMERGENCY SOS Emergency SOS Emergency SOS Emergency SOS Emergency SOS Emergency SOS Emergency SOS" [ref=e1738]':
+            - 'rowheader "PEACE OF MIND: EMERGENCY SOS" [ref=e1739]':
+              - generic [ref=e1740]: "PEACE OF MIND: EMERGENCY SOS"
+            - cell "Emergency SOS" [ref=e1741]:
+              - generic [ref=e1742]: Emergency SOS
+            - cell "Emergency SOS" [ref=e1743]:
+              - generic [ref=e1744]: Emergency SOS
+            - cell "Emergency SOS" [ref=e1745]:
+              - generic [ref=e1746]: Emergency SOS
+            - cell "Emergency SOS" [ref=e1747]:
+              - generic [ref=e1748]: Emergency SOS
+            - cell "Emergency SOS" [ref=e1749]:
+              - generic [ref=e1750]: Emergency SOS
+            - cell "Emergency SOS" [ref=e1751]:
+              - generic [ref=e1752]: Emergency SOS
+          - 'row "PEACE OF MIND: CRASH DETECTION Crash Detection Crash Detection Crash Detection Crash Detection Crash Detection Crash Detection" [ref=e1753]':
+            - 'rowheader "PEACE OF MIND: CRASH DETECTION" [ref=e1754]':
+              - generic [ref=e1755]: "PEACE OF MIND: CRASH DETECTION"
+            - cell "Crash Detection" [ref=e1756]:
+              - generic [ref=e1757]: Crash Detection
+            - cell "Crash Detection" [ref=e1758]:
+              - generic [ref=e1759]: Crash Detection
+            - cell "Crash Detection" [ref=e1760]:
+              - generic [ref=e1761]: Crash Detection
+            - cell "Crash Detection" [ref=e1762]:
+              - generic [ref=e1763]: Crash Detection
+            - cell "Crash Detection" [ref=e1764]:
+              - generic [ref=e1765]: Crash Detection
+            - cell "Crash Detection" [ref=e1766]:
+              - generic [ref=e1767]: Crash Detection
+          - row "CONNECTIVITY USB-C Supports USB 3 for up to 20x faster transfers USB-C Supports USB 3 for up to 20x faster transfers USB-C Supports USB 2 USB-C Supports USB 2 USB-C Supports USB 2 USB-C Supports USB 2" [ref=e1768]:
+            - rowheader "CONNECTIVITY" [ref=e1769]:
+              - generic [ref=e1770]: CONNECTIVITY
+            - cell "USB-C Supports USB 3 for up to 20x faster transfers" [ref=e1771]:
+              - generic [ref=e1772]: USB-C Supports USB 3 for up to 20x faster transfers
+            - cell "USB-C Supports USB 3 for up to 20x faster transfers" [ref=e1773]:
+              - generic [ref=e1774]: USB-C Supports USB 3 for up to 20x faster transfers
+            - cell "USB-C Supports USB 2" [ref=e1775]:
+              - generic [ref=e1776]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e1777]:
+              - generic [ref=e1778]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e1779]:
+              - generic [ref=e1780]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e1781]:
+              - generic [ref=e1782]: USB-C Supports USB 2
+          - 'row "MAGSAFE: WIRELESS CHARGING MagSafe wireless charging up to 25W with 30W adapter or higher MagSafe wireless charging up to 25W with 30W adapter or higher MagSafe wireless charging up to 20W with 30W adapter or higher MagSafe wireless charging up to 25W with 30W adapter or higher MagSafe wireless charging up to 15W with 20W adapter or higher MagSafe wireless charging up to 22W with 30W adapter or higher" [ref=e1783]':
+            - 'rowheader "MAGSAFE: WIRELESS CHARGING" [ref=e1784]':
+              - generic [ref=e1785]: "MAGSAFE: WIRELESS CHARGING"
+            - cell "MagSafe wireless charging up to 25W with 30W adapter or higher" [ref=e1786]:
+              - generic [ref=e1787]: MagSafe wireless charging up to 25W with 30W adapter or higher
+            - cell "MagSafe wireless charging up to 25W with 30W adapter or higher" [ref=e1788]:
+              - generic [ref=e1789]: MagSafe wireless charging up to 25W with 30W adapter or higher
+            - cell "MagSafe wireless charging up to 20W with 30W adapter or higher" [ref=e1790]:
+              - generic [ref=e1791]: MagSafe wireless charging up to 20W with 30W adapter or higher
+            - cell "MagSafe wireless charging up to 25W with 30W adapter or higher" [ref=e1792]:
+              - generic [ref=e1793]: MagSafe wireless charging up to 25W with 30W adapter or higher
+            - cell "MagSafe wireless charging up to 15W with 20W adapter or higher" [ref=e1794]:
+              - generic [ref=e1795]: MagSafe wireless charging up to 15W with 20W adapter or higher
+            - cell "MagSafe wireless charging up to 22W with 30W adapter or higher" [ref=e1796]:
+              - generic [ref=e1797]: MagSafe wireless charging up to 22W with 30W adapter or higher
+          - row "MAGSAFE Compatible with MagSafe cases, wallets, wireless chargers and more Compatible with MagSafe cases, wallets, wireless chargers and more Compatible with MagSafe cases, wallets, wireless chargers and more Compatible with MagSafe cases, wallets, wireless chargers and more Compatible with MagSafe cases, wallets, wireless chargers and more Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1798]:
+            - rowheader "MAGSAFE" [ref=e1799]:
+              - generic [ref=e1800]: MAGSAFE
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1801]:
+              - generic [ref=e1802]: Compatible with MagSafe cases, wallets, wireless chargers and more
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1803]:
+              - generic [ref=e1804]: Compatible with MagSafe cases, wallets, wireless chargers and more
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1805]:
+              - generic [ref=e1806]: Compatible with MagSafe cases, wallets, wireless chargers and more
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1807]:
+              - generic [ref=e1808]: Compatible with MagSafe cases, wallets, wireless chargers and more
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1809]:
+              - generic [ref=e1810]: Compatible with MagSafe cases, wallets, wireless chargers and more
+            - cell "Compatible with MagSafe cases, wallets, wireless chargers and more" [ref=e1811]:
+              - generic [ref=e1812]: Compatible with MagSafe cases, wallets, wireless chargers and more
+          - row "CAPACITY 256GB 512GB 1TB 2TB 256GB 512GB 1TB 2TB 256GB 512GB 1TB 256GB 512GB 256GB 512GB 128GB 256GB | — Not available 512GB | — Not available" [ref=e1813]:
+            - rowheader "CAPACITY" [ref=e1814]:
+              - generic [ref=e1815]: CAPACITY
+            - cell "256GB 512GB 1TB 2TB" [ref=e1816]:
+              - generic [ref=e1817]: 256GB 512GB 1TB 2TB
+            - cell "256GB 512GB 1TB 2TB" [ref=e1818]:
+              - generic [ref=e1819]: 256GB 512GB 1TB 2TB
+            - cell "256GB 512GB 1TB" [ref=e1820]:
+              - generic [ref=e1821]: 256GB 512GB 1TB
+            - cell "256GB 512GB" [ref=e1822]:
+              - generic [ref=e1823]: 256GB 512GB
+            - cell "256GB 512GB" [ref=e1824]:
+              - generic [ref=e1825]: 256GB 512GB
+            - cell "128GB 256GB | — Not available 512GB | — Not available" [ref=e1826]:
+              - generic [ref=e1827]: 128GB 256GB | — Not available 512GB | — Not available
+          - row [ref=e1828]:
+            - rowheader "DISPLAY" [ref=e1829]:
+              - generic [ref=e1830]: DISPLAY
+            - cell "Super Retina XDR display 17.42 cm / 6.9″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2868x1320-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness" [ref=e1831]:
+              - generic [ref=e1832]: Super Retina XDR display 17.42 cm / 6.9″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2868x1320-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness
+            - cell "Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2622x1206-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness" [ref=e1833]:
+              - generic [ref=e1834]: Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2622x1206-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness
+            - cell "Super Retina XDR display 16.63 cm / 6.5″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2736x1260-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness" [ref=e1835]:
+              - generic [ref=e1836]: Super Retina XDR display 16.63 cm / 6.5″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2736x1260-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness
+            - cell "Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2622x1206-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness" [ref=e1837]:
+              - generic [ref=e1838]: Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display Dynamic Island ProMotion technology with adaptive refresh rates up to 120Hz Always-On display HDR display 2622x1206-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 3,000 nits peak brightness (outdoor) 1 nit minimum brightness
+            - cell "Super Retina XDR display 15.40 cm / 6.1″ (diagonal) all-screen OLED display HDR display 2532x1170-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 800 nits max brightness (typical) 1,200 nits peak brightness (HDR)" [ref=e1839]:
+              - generic [ref=e1840]: Super Retina XDR display 15.40 cm / 6.1″ (diagonal) all-screen OLED display HDR display 2532x1170-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 800 nits max brightness (typical) 1,200 nits peak brightness (HDR)
+            - cell "Super Retina XDR display 15.54 cm / 6.1″ (diagonal) all-screen OLED display Dynamic Island HDR display 2556x1179-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 2,000 nits peak brightness (outdoor) 1 nit minimum brightness" [ref=e1841]:
+              - generic [ref=e1842]: Super Retina XDR display 15.54 cm / 6.1″ (diagonal) all-screen OLED display Dynamic Island HDR display 2556x1179-pixel resolution at 460 ppi 20,00,000:1 contrast ratio (typical) True Tone display Wide colour display (P3) Haptic Touch 1,000 nits max brightness (typical) 1,600 nits peak brightness (HDR) 2,000 nits peak brightness (outdoor) 1 nit minimum brightness
+          - row "HEIGHT 163.4 mm (6.43″) 150.0 mm (5.91″) 156.2 mm (6.15″) 149.6 mm (5.89″) 146.7 mm (5.78″) 147.6 mm (5.81″)" [ref=e1843]:
+            - rowheader "HEIGHT" [ref=e1844]:
+              - generic [ref=e1845]: HEIGHT
+            - cell "163.4 mm (6.43″)" [ref=e1846]:
+              - generic [ref=e1847]: 163.4 mm (6.43″)
+            - cell "150.0 mm (5.91″)" [ref=e1848]:
+              - generic [ref=e1849]: 150.0 mm (5.91″)
+            - cell "156.2 mm (6.15″)" [ref=e1850]:
+              - generic [ref=e1851]: 156.2 mm (6.15″)
+            - cell "149.6 mm (5.89″)" [ref=e1852]:
+              - generic [ref=e1853]: 149.6 mm (5.89″)
+            - cell "146.7 mm (5.78″)" [ref=e1854]:
+              - generic [ref=e1855]: 146.7 mm (5.78″)
+            - cell "147.6 mm (5.81″)" [ref=e1856]:
+              - generic [ref=e1857]: 147.6 mm (5.81″)
+          - row "WIDTH 78.0 mm (3.07″) 71.9 mm (2.83″) 74.7 mm (2.94″) 71.5 mm (2.81″) 71.5 mm (2.82″) 71.6 mm (2.82″)" [ref=e1858]:
+            - rowheader "WIDTH" [ref=e1859]:
+              - generic [ref=e1860]: WIDTH
+            - cell "78.0 mm (3.07″)" [ref=e1861]:
+              - generic [ref=e1862]: 78.0 mm (3.07″)
+            - cell "71.9 mm (2.83″)" [ref=e1863]:
+              - generic [ref=e1864]: 71.9 mm (2.83″)
+            - cell "74.7 mm (2.94″)" [ref=e1865]:
+              - generic [ref=e1866]: 74.7 mm (2.94″)
+            - cell "71.5 mm (2.81″)" [ref=e1867]:
+              - generic [ref=e1868]: 71.5 mm (2.81″)
+            - cell "71.5 mm (2.82″)" [ref=e1869]:
+              - generic [ref=e1870]: 71.5 mm (2.82″)
+            - cell "71.6 mm (2.82″)" [ref=e1871]:
+              - generic [ref=e1872]: 71.6 mm (2.82″)
+          - row "DEPTH 8.75 mm (0.34″) 8.75 mm (0.34″) 5.64 mm (0.22″) 7.95 mm (0.31″) 7.80 mm (0.31″) 7.80 mm (0.31″)" [ref=e1873]:
+            - rowheader "DEPTH" [ref=e1874]:
+              - generic [ref=e1875]: DEPTH
+            - cell "8.75 mm (0.34″)" [ref=e1876]:
+              - generic [ref=e1877]: 8.75 mm (0.34″)
+            - cell "8.75 mm (0.34″)" [ref=e1878]:
+              - generic [ref=e1879]: 8.75 mm (0.34″)
+            - cell "5.64 mm (0.22″)" [ref=e1880]:
+              - generic [ref=e1881]: 5.64 mm (0.22″)
+            - cell "7.95 mm (0.31″)" [ref=e1882]:
+              - generic [ref=e1883]: 7.95 mm (0.31″)
+            - cell "7.80 mm (0.31″)" [ref=e1884]:
+              - generic [ref=e1885]: 7.80 mm (0.31″)
+            - cell "7.80 mm (0.31″)" [ref=e1886]:
+              - generic [ref=e1887]: 7.80 mm (0.31″)
+          - row "WEIGHT 249 g (8.78 oz.) 211 g (7.44 oz.) 165 g (5.82 oz.) 177 g (6.24 oz.) 170 g (6.00 oz.) 170 g (6.00 oz.)" [ref=e1888]:
+            - rowheader "WEIGHT" [ref=e1889]:
+              - generic [ref=e1890]: WEIGHT
+            - cell "249 g (8.78 oz.)" [ref=e1891]:
+              - generic [ref=e1892]: 249 g (8.78 oz.)
+            - cell "211 g (7.44 oz.)" [ref=e1893]:
+              - generic [ref=e1894]: 211 g (7.44 oz.)
+            - cell "165 g (5.82 oz.)" [ref=e1895]:
+              - generic [ref=e1896]: 165 g (5.82 oz.)
+            - cell "177 g (6.24 oz.)" [ref=e1897]:
+              - generic [ref=e1898]: 177 g (6.24 oz.)
+            - cell "170 g (6.00 oz.)" [ref=e1899]:
+              - generic [ref=e1900]: 170 g (6.00 oz.)
+            - cell "170 g (6.00 oz.)" [ref=e1901]:
+              - generic [ref=e1902]: 170 g (6.00 oz.)
+          - row "SPLASH, WATER AND DUST RESISTANT Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529 Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529 Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529 Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529 Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529 Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1903]:
+            - rowheader "SPLASH, WATER AND DUST RESISTANT" [ref=e1904]:
+              - generic [ref=e1905]: SPLASH, WATER AND DUST RESISTANT
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1906]:
+              - generic [ref=e1907]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1908]:
+              - generic [ref=e1909]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1910]:
+              - generic [ref=e1911]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1912]:
+              - generic [ref=e1913]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1914]:
+              - generic [ref=e1915]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+            - cell "Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529" [ref=e1916]:
+              - generic [ref=e1917]: Rated IP68 (maximum depth of 6 metres up to 30 minutes) under IEC standard 60529
+          - row [ref=e1918]:
+            - rowheader "APPLE INTELLIGENCE AND SIRI AI" [ref=e1919]:
+              - generic [ref=e1920]: APPLE INTELLIGENCE AND SIRI AI
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1921]:
+              - generic [ref=e1922]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1923]:
+              - generic [ref=e1924]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1925]:
+              - generic [ref=e1926]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1927]:
+              - generic [ref=e1928]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1929]:
+              - generic [ref=e1930]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+            - cell "The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps." [ref=e1931]:
+              - generic [ref=e1932]: The next generation of Apple Intelligence is centred around you, integrated into your apps and built with privacy. Apple Intelligence powers Siri AI — an entirely new version of Siri that’s more personal, conversational and powerful, along with helpful features across apps.
+          - row [ref=e1933]:
+            - rowheader "CHIP" [ref=e1934]:
+              - generic [ref=e1935]: CHIP
+            - cell "A20 Pro chip 6-core CPU with 2 super cores and 4 efficiency cores 7-core GPU with Neural Accelerators Dual 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1936]:
+              - generic [ref=e1937]: A20 Pro chip 6-core CPU with 2 super cores and 4 efficiency cores 7-core GPU with Neural Accelerators Dual 16-core Neural Engine Hardware-accelerated ray tracing
+            - cell "A20 Pro chip 6-core CPU with 2 super cores and 4 efficiency cores 7-core GPU with Neural Accelerators Dual 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1938]:
+              - generic [ref=e1939]: A20 Pro chip 6-core CPU with 2 super cores and 4 efficiency cores 7-core GPU with Neural Accelerators Dual 16-core Neural Engine Hardware-accelerated ray tracing
+            - cell "A19 Pro chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1940]:
+              - generic [ref=e1941]: A19 Pro chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing
+            - cell "A19 chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1942]:
+              - generic [ref=e1943]: A19 chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing
+            - cell "A19 chip 6-core CPU with 2 performance and 4 efficiency cores 4-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1944]:
+              - generic [ref=e1945]: A19 chip 6-core CPU with 2 performance and 4 efficiency cores 4-core GPU with Neural Accelerators 16-core Neural Engine Hardware-accelerated ray tracing
+            - cell "A18 chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU 16-core Neural Engine Hardware-accelerated ray tracing" [ref=e1946]:
+              - generic [ref=e1947]: A18 chip 6-core CPU with 2 performance and 4 efficiency cores 5-core GPU 16-core Neural Engine Hardware-accelerated ray tracing
+          - row [ref=e1948]:
+            - rowheader "CAMERA" [ref=e1949]:
+              - generic [ref=e1950]: CAMERA
+            - cell "48MP Pro Fusion camera system 48MP Fusion Main with variable aperture | 48MP Fusion Ultra Wide | 48MP Fusion Telephoto Second-generation sensor-shift optical image stabilisation (Fusion Main) | 3D sensor-shift optical image stabilisation (Fusion Telephoto) .5x, 1x, 2x, 4x, 8x optical zoom options 0.5x, 1x, 2x, 4x, 8x optical zoom options ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) Pro controls for lens aperture, shutter speed, white balance and viewing histogram Photographic Styles 3 Smart focus tracking Apple Reference Image (Fusion Main) Adaptive True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos ProRAW" [ref=e1951]:
+              - generic [ref=e1952]: 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture | 48MP Fusion Ultra Wide | 48MP Fusion Telephoto Second-generation sensor-shift optical image stabilisation (Fusion Main) | 3D sensor-shift optical image stabilisation (Fusion Telephoto) .5x, 1x, 2x, 4x, 8x optical zoom options 0.5x, 1x, 2x, 4x, 8x optical zoom options ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) Pro controls for lens aperture, shutter speed, white balance and viewing histogram Photographic Styles 3 Smart focus tracking Apple Reference Image (Fusion Main) Adaptive True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos ProRAW
+            - cell "48MP Pro Fusion camera system 48MP Fusion Main with variable aperture | 48MP Fusion Ultra Wide | 48MP Fusion Telephoto Second-generation sensor-shift optical image stabilisation (Fusion Main) | 3D sensor-shift optical image stabilisation (Fusion Telephoto) .5x, 1x, 2x, 4x, 8x optical zoom options 0.5x, 1x, 2x, 4x, 8x optical zoom options ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) Pro controls for lens aperture, shutter speed, white balance and viewing histogram Photographic Styles 3 Smart focus tracking Apple Reference Image (Fusion Main) Adaptive True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos ProRAW" [ref=e1953]:
+              - generic [ref=e1954]: 48MP Pro Fusion camera system 48MP Fusion Main with variable aperture | 48MP Fusion Ultra Wide | 48MP Fusion Telephoto Second-generation sensor-shift optical image stabilisation (Fusion Main) | 3D sensor-shift optical image stabilisation (Fusion Telephoto) .5x, 1x, 2x, 4x, 8x optical zoom options 0.5x, 1x, 2x, 4x, 8x optical zoom options ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 variable aperture options (Fusion Main) Pro controls for lens aperture, shutter speed, white balance and viewing histogram Photographic Styles 3 Smart focus tracking Apple Reference Image (Fusion Main) Adaptive True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos ProRAW
+            - cell "48MP Fusion camera system 48MP Fusion Main Sensor-shift optical image stabilisation 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode" [ref=e1955]:
+              - generic [ref=e1956]: 48MP Fusion camera system 48MP Fusion Main Sensor-shift optical image stabilisation 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode
+            - cell "48MP Dual Fusion camera system 48MP Fusion Main | 48MP Fusion Ultra Wide Sensor-shift optical image stabilisation (Fusion Main) .5x, 1x, 2x optical zoom options 0.5x, 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos" [ref=e1957]:
+              - generic [ref=e1958]: 48MP Dual Fusion camera system 48MP Fusion Main | 48MP Fusion Ultra Wide Sensor-shift optical image stabilisation (Fusion Main) .5x, 1x, 2x optical zoom options 0.5x, 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos
+            - cell "48MP Fusion camera system 48MP Fusion Main Optical image stabilisation 1x, 2x optical zoom options Photographic Styles True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode" [ref=e1959]:
+              - generic [ref=e1960]: 48MP Fusion camera system 48MP Fusion Main Optical image stabilisation 1x, 2x optical zoom options Photographic Styles True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode
+            - cell "Advanced dual-camera system 48MP Fusion Main | 12MP Ultra Wide Sensor-shift optical image stabilisation (Fusion Main) .5x, 1x, 2x optical zoom options 0.5x, 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos" [ref=e1961]:
+              - generic [ref=e1962]: Advanced dual-camera system 48MP Fusion Main | 12MP Ultra Wide Sensor-shift optical image stabilisation (Fusion Main) .5x, 1x, 2x optical zoom options 0.5x, 1x, 2x optical zoom options Photographic Styles 2 True Tone flash Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Portrait Lighting with six effects Night mode Macro photography Spatial photos
+          - row [ref=e1963]:
+            - rowheader "VIDEO RECORDING" [ref=e1964]:
+              - generic [ref=e1965]: VIDEO RECORDING
+            - cell [ref=e1966]:
+              - generic [ref=e1967]: 4K Dolby Vision video recording up to 120 fps (Fusion Main), up to 60 fps (Fusion Ultra Wide, Fusion Telephoto) Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 60 fps) Cinematic mode effects from video Pro controls for lens aperture, shutter speed, white balance and viewing histogram Smart focus tracking Improved low-light video Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps ProRes video recording up to 4K at 120 fps with external recording ProRes RAW Academy Color Encoding System Apple Log 2 video recording Genlock support Macro video recording, including slow motion and time lapse Slow‑motion video support for 1080p up to 240 fps and 4K Dolby Vision up to 120 fps (Fusion Main) Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Second-generation sensor-shift optical image stabilisation (Fusion Main) 3D sensor-shift optical image stabilisation (Fusion Telephoto) Spatial Audio and stereo recording Studio-quality four-mic array Wind noise reduction Audio Mix
+            - cell [ref=e1968]:
+              - generic [ref=e1969]: 4K Dolby Vision video recording up to 120 fps (Fusion Main), up to 60 fps (Fusion Ultra Wide, Fusion Telephoto) Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 60 fps) Cinematic mode effects from video Pro controls for lens aperture, shutter speed, white balance and viewing histogram Smart focus tracking Improved low-light video Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps ProRes video recording up to 4K at 120 fps with external recording ProRes RAW Academy Color Encoding System Apple Log 2 video recording Genlock support Macro video recording, including slow motion and time lapse Slow‑motion video support for 1080p up to 240 fps and 4K Dolby Vision up to 120 fps (Fusion Main) Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Second-generation sensor-shift optical image stabilisation (Fusion Main) 3D sensor-shift optical image stabilisation (Fusion Telephoto) Spatial Audio and stereo recording Studio-quality four-mic array Wind noise reduction Audio Mix
+            - cell "4K Dolby Vision video recording up to 60 fps Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation Spatial Audio and stereo recording Wind noise reduction Audio Mix" [ref=e1970]:
+              - generic [ref=e1971]: 4K Dolby Vision video recording up to 60 fps Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation Spatial Audio and stereo recording Wind noise reduction Audio Mix
+            - cell "4K Dolby Vision video recording up to 60 fps Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 30 fps) Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps Macro video recording, including slow motion and time lapse Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation (Fusion Main) Spatial Audio and stereo recording Wind noise reduction Audio Mix" [ref=e1972]:
+              - generic [ref=e1973]: 4K Dolby Vision video recording up to 60 fps Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 30 fps) Dual Capture (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps Macro video recording, including slow motion and time lapse Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation (Fusion Main) Spatial Audio and stereo recording Wind noise reduction Audio Mix
+            - cell "4K Dolby Vision video recording up to 60 fps Slow‑motion video support up to 1080p at 240 fps QuickTake video Optical image stabilisation Spatial Audio and stereo recording Wind noise reduction Audio Mix" [ref=e1974]:
+              - generic [ref=e1975]: 4K Dolby Vision video recording up to 60 fps Slow‑motion video support up to 1080p at 240 fps QuickTake video Optical image stabilisation Spatial Audio and stereo recording Wind noise reduction Audio Mix
+            - cell "4K Dolby Vision video recording up to 60 fps Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps Macro video recording, including slow motion and time lapse Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation (Fusion Main) Spatial Audio and stereo recording Wind noise reduction Audio Mix" [ref=e1976]:
+              - generic [ref=e1977]: 4K Dolby Vision video recording up to 60 fps Cinematic mode for recording videos with shallow depth of field (up to 4K Dolby Vision at 30 fps) Action mode (up to 2.8K Dolby Vision at 60 fps) Spatial video recording at 1080p at 30 fps Macro video recording, including slow motion and time lapse Slow‑motion video support up to 1080p at 240 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Sensor-shift optical image stabilisation (Fusion Main) Spatial Audio and stereo recording Wind noise reduction Audio Mix
+          - row [ref=e1978]:
+            - rowheader "FRONT CAMERA" [ref=e1979]:
+              - generic [ref=e1980]: FRONT CAMERA
+            - cell "18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Tap to zoom and rotate Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 3 Smart focus tracking Improved low-light video 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Cinematic mode effects from video ProRes video recording up to 4K at 60 fps with external recording Slow-motion video support for 1080p at 120 fps Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1981]:
+              - generic [ref=e1982]: 18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Tap to zoom and rotate Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 3 Smart focus tracking Improved low-light video 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Cinematic mode effects from video ProRes video recording up to 4K at 60 fps with external recording Slow-motion video support for 1080p at 120 fps Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)
+            - cell "18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Tap to zoom and rotate Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 3 Smart focus tracking Improved low-light video 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Cinematic mode effects from video ProRes video recording up to 4K at 60 fps with external recording Slow-motion video support for 1080p at 120 fps Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1983]:
+              - generic [ref=e1984]: 18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Tap to zoom and rotate Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 3 Smart focus tracking Improved low-light video 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Cinematic mode effects from video ProRes video recording up to 4K at 60 fps with external recording Slow-motion video support for 1080p at 120 fps Time-lapse video recording with stabilisation up to 4K Dolby Vision QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)
+            - cell "18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1985]:
+              - generic [ref=e1986]: 18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)
+            - cell "18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1987]:
+              - generic [ref=e1988]: 18MP Center Stage front camera 18MP photos Centre Stage for photos Dual Capture Centre Stage for video calls Ultra-stabilised video Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)
+            - cell "TrueDepth front camera 12MP photos Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 4K Dolby Vision video recording up to 60 fps Slow-motion video support for 1080p at 120 fps QuickTake video Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1989]:
+              - generic [ref=e1990]: TrueDepth front camera 12MP photos Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 4K Dolby Vision video recording up to 60 fps Slow-motion video support for 1080p at 120 fps QuickTake video Cinematic video stabilisation (4K, 1080p and 720p)
+            - cell "TrueDepth front camera 12MP photos Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)" [ref=e1991]:
+              - generic [ref=e1992]: TrueDepth front camera 12MP photos Photonic Engine Deep Fusion Smart HDR 5 for photos Next-generation portraits with Focus and Depth Control Night mode Photographic Styles 2 4K Dolby Vision video recording up to 60 fps Cinematic mode up to 4K Dolby Vision at 30 fps Slow-motion video support for 1080p at 120 fps QuickTake video (up to 4K at 60 fps in Dolby Vision HDR) Cinematic video stabilisation (4K, 1080p and 720p)
+          - row "VIDEO PLAYBACK Up to 43 hours Up to 34 hours Up to 27 hours Video playback with iPhone Air MagSafe Battery Up to 40 hours Up to 30 hours Up to 26 hours Up to 22 hours" [ref=e1993]:
+            - rowheader "VIDEO PLAYBACK" [ref=e1994]:
+              - generic [ref=e1995]: VIDEO PLAYBACK
+            - cell "Up to 43 hours" [ref=e1996]:
+              - generic [ref=e1997]: Up to 43 hours
+            - cell "Up to 34 hours" [ref=e1998]:
+              - generic [ref=e1999]: Up to 34 hours
+            - cell "Up to 27 hours Video playback with iPhone Air MagSafe Battery Up to 40 hours" [ref=e2000]:
+              - generic [ref=e2001]: Up to 27 hours Video playback with iPhone Air MagSafe Battery Up to 40 hours
+            - cell "Up to 30 hours" [ref=e2002]:
+              - generic [ref=e2003]: Up to 30 hours
+            - cell "Up to 26 hours" [ref=e2004]:
+              - generic [ref=e2005]: Up to 26 hours
+            - cell "Up to 22 hours" [ref=e2006]:
+              - generic [ref=e2007]: Up to 22 hours
+          - row "VIDEO PLAYBACK (STREAMED) Up to 38 hours Up to 31 hours Up to 22 hours Video playback (streamed) with iPhone Air MagSafe Battery Up to 35 hours Up to 27 hours Up to 21 hours Up to 18 hours" [ref=e2008]:
+            - rowheader "VIDEO PLAYBACK (STREAMED)" [ref=e2009]:
+              - generic [ref=e2010]: VIDEO PLAYBACK (STREAMED)
+            - cell "Up to 38 hours" [ref=e2011]:
+              - generic [ref=e2012]: Up to 38 hours
+            - cell "Up to 31 hours" [ref=e2013]:
+              - generic [ref=e2014]: Up to 31 hours
+            - cell "Up to 22 hours Video playback (streamed) with iPhone Air MagSafe Battery Up to 35 hours" [ref=e2015]:
+              - generic [ref=e2016]: Up to 22 hours Video playback (streamed) with iPhone Air MagSafe Battery Up to 35 hours
+            - cell "Up to 27 hours" [ref=e2017]:
+              - generic [ref=e2018]: Up to 27 hours
+            - cell "Up to 21 hours" [ref=e2019]:
+              - generic [ref=e2020]: Up to 21 hours
+            - cell "Up to 18 hours" [ref=e2021]:
+              - generic [ref=e2022]: Up to 18 hours
+          - row [ref=e2023]:
+            - rowheader "FAST-CHARGE CAPABLE" [ref=e2024]:
+              - generic [ref=e2025]: FAST-CHARGE CAPABLE
+            - cell "Up to 50% charge in around 15 minutes when using 60W-capable adapter or higher with Adjustable Voltage Supply (available separately) paired with USB‑C charging cable" [ref=e2026]:
+              - generic [ref=e2027]: Up to 50% charge in around 15 minutes when using 60W-capable adapter or higher with Adjustable Voltage Supply (available separately) paired with USB‑C charging cable
+            - cell "Up to 50% charge in around 15 minutes when using 60W-capable adapter or higher with Adjustable Voltage Supply (available separately) paired with USB‑C charging cable" [ref=e2028]:
+              - generic [ref=e2029]: Up to 50% charge in around 15 minutes when using 60W-capable adapter or higher with Adjustable Voltage Supply (available separately) paired with USB‑C charging cable
+            - cell "Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable, or 30W adapter or higher paired with MagSafe Charger (both available separately)" [ref=e2030]:
+              - generic [ref=e2031]: Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable, or 30W adapter or higher paired with MagSafe Charger (both available separately)
+            - cell "Up to 50% charge in 20 minutes with 40W adapter or higher (available separately) paired with USB-C charging cable" [ref=e2032]:
+              - generic [ref=e2033]: Up to 50% charge in 20 minutes with 40W adapter or higher (available separately) paired with USB-C charging cable
+            - cell "Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable" [ref=e2034]:
+              - generic [ref=e2035]: Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable
+            - cell "Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable, or 30W adapter or higher paired with MagSafe Charger (both available separately)" [ref=e2036]:
+              - generic [ref=e2037]: Up to 50% charge in 30 minutes with 20W adapter or higher (available separately) paired with USB-C charging cable, or 30W adapter or higher paired with MagSafe Charger (both available separately)
+          - row "POWER AND BATTERY Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately) Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately) Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 30W adapter or higher paired with MagSafe Charger (both available separately) Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging" [ref=e2038]:
+            - rowheader "POWER AND BATTERY" [ref=e2039]:
+              - generic [ref=e2040]: POWER AND BATTERY
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately)" [ref=e2041]:
+              - generic [ref=e2042]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately)
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately)" [ref=e2043]:
+              - generic [ref=e2044]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 35W adapter or higher paired with MagSafe Charger (both available separately)
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging" [ref=e2045]:
+              - generic [ref=e2046]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 30W adapter or higher paired with MagSafe Charger (both available separately)" [ref=e2047]:
+              - generic [ref=e2048]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging Up to 50% charge in 30 minutes with 30W adapter or higher paired with MagSafe Charger (both available separately)
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging" [ref=e2049]:
+              - generic [ref=e2050]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging
+            - cell "Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging" [ref=e2051]:
+              - generic [ref=e2052]: Built-in rechargeable lithium‑ion battery MagSafe, Qi2 and Qi wireless charging
+          - row "PEACE OF MIND Emergency SOS Crash Detection Emergency SOS Crash Detection Emergency SOS Crash Detection Emergency SOS Crash Detection Emergency SOS Crash Detection Emergency SOS Crash Detection" [ref=e2053]:
+            - rowheader "PEACE OF MIND" [ref=e2054]:
+              - generic [ref=e2055]: PEACE OF MIND
+            - cell "Emergency SOS Crash Detection" [ref=e2056]:
+              - generic [ref=e2057]: Emergency SOS Crash Detection
+            - cell "Emergency SOS Crash Detection" [ref=e2058]:
+              - generic [ref=e2059]: Emergency SOS Crash Detection
+            - cell "Emergency SOS Crash Detection" [ref=e2060]:
+              - generic [ref=e2061]: Emergency SOS Crash Detection
+            - cell "Emergency SOS Crash Detection" [ref=e2062]:
+              - generic [ref=e2063]: Emergency SOS Crash Detection
+            - cell "Emergency SOS Crash Detection" [ref=e2064]:
+              - generic [ref=e2065]: Emergency SOS Crash Detection
+            - cell "Emergency SOS Crash Detection" [ref=e2066]:
+              - generic [ref=e2067]: Emergency SOS Crash Detection
+          - row [ref=e2068]:
+            - rowheader "CELLULAR AND WIRELESS" [ref=e2069]:
+              - generic [ref=e2070]: CELLULAR AND WIRELESS
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2071]:
+              - generic [ref=e2072]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2073]:
+              - generic [ref=e2074]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2075]:
+              - generic [ref=e2076]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2077]:
+              - generic [ref=e2078]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 6 Apple second-generation Ultra Wideband chip Thread networking technology Precision dual-frequency GPS (GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC) VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi‑Fi 6 Bluetooth 5.3 GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2079]:
+              - generic [ref=e2080]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi‑Fi 6 Bluetooth 5.3 GPS, GLONASS, Galileo, QZSS, BeiDou and NavIC VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+            - cell "5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 5.3 Apple second-generation Ultra Wideband chip Thread networking technology GPS, GLONASS, Galileo, QZSS and BeiDou VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling" [ref=e2081]:
+              - generic [ref=e2082]: 5G (sub-6 GHz) with 4x4 MIMO Gigabit LTE Wi-Fi 7 Bluetooth 5.3 Apple second-generation Ultra Wideband chip Thread networking technology GPS, GLONASS, Galileo, QZSS and BeiDou VoLTE NFC with reader mode Express Cards with power reserve Wi-Fi calling
+          - row "SECURE AUTHENTICATION Face ID Enabled by TrueDepth technology in the Center Stage front camera Face ID Enabled by TrueDepth technology in the Center Stage front camera Face ID Enabled by TrueDepth technology in the Center Stage front camera Face ID Enabled by TrueDepth technology in the Center Stage front camera Face ID Enabled by TrueDepth front camera for facial recognition Face ID Enabled by TrueDepth front camera for facial recognition" [ref=e2083]:
+            - rowheader "SECURE AUTHENTICATION" [ref=e2084]:
+              - generic [ref=e2085]: SECURE AUTHENTICATION
+            - cell "Face ID Enabled by TrueDepth technology in the Center Stage front camera" [ref=e2086]:
+              - generic [ref=e2087]: Face ID Enabled by TrueDepth technology in the Center Stage front camera
+            - cell "Face ID Enabled by TrueDepth technology in the Center Stage front camera" [ref=e2088]:
+              - generic [ref=e2089]: Face ID Enabled by TrueDepth technology in the Center Stage front camera
+            - cell "Face ID Enabled by TrueDepth technology in the Center Stage front camera" [ref=e2090]:
+              - generic [ref=e2091]: Face ID Enabled by TrueDepth technology in the Center Stage front camera
+            - cell "Face ID Enabled by TrueDepth technology in the Center Stage front camera" [ref=e2092]:
+              - generic [ref=e2093]: Face ID Enabled by TrueDepth technology in the Center Stage front camera
+            - cell "Face ID Enabled by TrueDepth front camera for facial recognition" [ref=e2094]:
+              - generic [ref=e2095]: Face ID Enabled by TrueDepth front camera for facial recognition
+            - cell "Face ID Enabled by TrueDepth front camera for facial recognition" [ref=e2096]:
+              - generic [ref=e2097]: Face ID Enabled by TrueDepth front camera for facial recognition
+          - row [ref=e2098]:
+            - rowheader "SIRI" [ref=e2099]:
+              - generic [ref=e2100]: SIRI
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2101]:
+              - generic [ref=e2102]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2103]:
+              - generic [ref=e2104]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2105]:
+              - generic [ref=e2106]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2107]:
+              - generic [ref=e2108]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2109]:
+              - generic [ref=e2110]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+            - cell "Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful" [ref=e2111]:
+              - generic [ref=e2112]: Get help with everyday tasks like sending messages, setting reminders and more Activate hands-free with only your voice using “Hey Siri” or use Type to Siri Protected by the strongest privacy of any intelligent assistant Powered by Apple Intelligence, Siri is more natural and helpful
+          - row "SENSORS LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2113]:
+            - rowheader "SENSORS" [ref=e2114]:
+              - generic [ref=e2115]: SENSORS
+            - cell "LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2116]:
+              - generic [ref=e2117]: LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+            - cell "LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2118]:
+              - generic [ref=e2119]: LiDAR Scanner High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+            - cell "High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2120]:
+              - generic [ref=e2121]: High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+            - cell "High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2122]:
+              - generic [ref=e2123]: High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+            - cell "High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2124]:
+              - generic [ref=e2125]: High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+            - cell "High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer" [ref=e2126]:
+              - generic [ref=e2127]: High dynamic range gyro High-g accelerometer Proximity sensor Dual ambient light sensors Barometer
+          - row "SIM CARD Dual SIM (nano-SIM and eSIM) Dual eSIM support Dual SIM (nano-SIM and eSIM) Dual eSIM support Dual eSIM Two active eSIMs; stores eight or more eSIMs Supports advanced eSIM technology for more convenience and security (not compatible with physical SIM cards) Dual SIM (nano-SIM and eSIM) Dual eSIM support Dual SIM (nano-SIM and eSIM) Dual eSIM support Dual SIM (two active eSIMs or nano-SIM and eSIM)" [ref=e2128]:
+            - rowheader "SIM CARD" [ref=e2129]:
+              - generic [ref=e2130]: SIM CARD
+            - cell "Dual SIM (nano-SIM and eSIM) Dual eSIM support" [ref=e2131]:
+              - generic [ref=e2132]: Dual SIM (nano-SIM and eSIM) Dual eSIM support
+            - cell "Dual SIM (nano-SIM and eSIM) Dual eSIM support" [ref=e2133]:
+              - generic [ref=e2134]: Dual SIM (nano-SIM and eSIM) Dual eSIM support
+            - cell "Dual eSIM Two active eSIMs; stores eight or more eSIMs Supports advanced eSIM technology for more convenience and security (not compatible with physical SIM cards)" [ref=e2135]:
+              - generic [ref=e2136]: Dual eSIM Two active eSIMs; stores eight or more eSIMs Supports advanced eSIM technology for more convenience and security (not compatible with physical SIM cards)
+            - cell "Dual SIM (nano-SIM and eSIM) Dual eSIM support" [ref=e2137]:
+              - generic [ref=e2138]: Dual SIM (nano-SIM and eSIM) Dual eSIM support
+            - cell "Dual SIM (nano-SIM and eSIM) Dual eSIM support" [ref=e2139]:
+              - generic [ref=e2140]: Dual SIM (nano-SIM and eSIM) Dual eSIM support
+            - cell "Dual SIM (two active eSIMs or nano-SIM and eSIM)" [ref=e2141]:
+              - generic [ref=e2142]: Dual SIM (two active eSIMs or nano-SIM and eSIM)
+          - row "CONNECTOR USB-C Supports USB 3 (up to 10 Gbps) USB-C Supports USB 3 (up to 10 Gbps) USB-C Supports USB 2 USB-C Supports USB 2 USB-C Supports USB 2 USB-C Supports USB 2" [ref=e2143]:
+            - rowheader "CONNECTOR" [ref=e2144]:
+              - generic [ref=e2145]: CONNECTOR
+            - cell "USB-C Supports USB 3 (up to 10 Gbps)" [ref=e2146]:
+              - generic [ref=e2147]: USB-C Supports USB 3 (up to 10 Gbps)
+            - cell "USB-C Supports USB 3 (up to 10 Gbps)" [ref=e2148]:
+              - generic [ref=e2149]: USB-C Supports USB 3 (up to 10 Gbps)
+            - cell "USB-C Supports USB 2" [ref=e2150]:
+              - generic [ref=e2151]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e2152]:
+              - generic [ref=e2153]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e2154]:
+              - generic [ref=e2155]: USB-C Supports USB 2
+            - cell "USB-C Supports USB 2" [ref=e2156]:
+              - generic [ref=e2157]: USB-C Supports USB 2
+    - generic [ref=e2159]:
+      - heading "Technical Details" [level=2] [ref=e2164]
+      - heading "Apple iPhone 18 Pro" [level=3] [ref=e2169]
+      - table [ref=e2174]:
+        - rowgroup [ref=e2175]:
+          - row "Finish Aluminium unibody design Ceramic Shield 2 front Ceramic Shield back" [ref=e2176]:
+            - rowheader "Finish" [ref=e2177]:
+              - paragraph [ref=e2178]: Finish
+            - cell "Aluminium unibody design Ceramic Shield 2 front Ceramic Shield back" [ref=e2179]:
+              - paragraph [ref=e2180]: Aluminium unibody design Ceramic Shield 2 front Ceramic Shield back
+          - row "Capacity iPhone 18 Pro 256GB 512GB 1TB 2TB" [ref=e2181]:
+            - rowheader "Capacity" [ref=e2182]:
+              - paragraph [ref=e2183]: Capacity
+            - cell "iPhone 18 Pro 256GB 512GB 1TB 2TB" [ref=e2184]:
+              - paragraph [ref=e2185]: iPhone 18 Pro 256GB 512GB 1TB 2TB
+          - 'row "Size and Weight Width: 71.9 mm(2.83″) Height: 150.0 mm(5.91″) Depth: 8.75 mm(0.34″) iPhone 18 Pro Weight: 211 g (7.44 oz.)" [ref=e2186]':
+            - rowheader "Size and Weight" [ref=e2187]:
+              - paragraph [ref=e2188]: Size and Weight
+            - 'cell "Width: 71.9 mm(2.83″) Height: 150.0 mm(5.91″) Depth: 8.75 mm(0.34″) iPhone 18 Pro Weight: 211 g (7.44 oz.)" [ref=e2189]':
+              - paragraph [ref=e2190]: "Width: 71.9 mm(2.83″) Height: 150.0 mm(5.91″) Depth: 8.75 mm(0.34″) iPhone 18 Pro Weight: 211 g (7.44 oz.)"
+          - row "Display iPhone 18 Pro Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display 2622x1206-pixel resolution at 460 ppi" [ref=e2191]:
+            - rowheader "Display" [ref=e2192]:
+              - paragraph [ref=e2193]: Display
+            - cell "iPhone 18 Pro Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display 2622x1206-pixel resolution at 460 ppi" [ref=e2194]:
+              - paragraph [ref=e2195]: iPhone 18 Pro Super Retina XDR display 15.93 cm / 6.3″ (diagonal) all-screen OLED display 2622x1206-pixel resolution at 460 ppi
+      - paragraph [ref=e2200]:
+        - link "See full technical details" [ref=e2202] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e2203]:
+      - separator [ref=e2204]
+      - generic [ref=e2206]:
+        - heading "iPhone 18 Pro Mobile Phone Information" [level=2] [ref=e2207]
+        - generic [ref=e2210]:
+          - generic [ref=e2213]:
+            - heading "Technical Details" [level=1] [ref=e2216]
+            - table [ref=e2220]:
+              - rowgroup [ref=e2221]:
+                - row "Manufacturer ‎Apple" [ref=e2222]:
+                  - rowheader "Manufacturer" [ref=e2223]
+                  - cell "‎Apple" [ref=e2224]
+                - row "Country of Origin ‎China" [ref=e2225]:
+                  - rowheader "Country of Origin" [ref=e2226]
+                  - cell "‎China" [ref=e2227]
+                - row "Item model number ‎MJRP4HN/A" [ref=e2228]:
+                  - rowheader "Item model number" [ref=e2229]
+                  - cell "‎MJRP4HN/A" [ref=e2230]
+                - row "Product Dimensions ‎0.87 x 7.19 x 15 cm; 212 g" [ref=e2231]:
+                  - rowheader "Product Dimensions" [ref=e2232]
+                  - cell "‎0.87 x 7.19 x 15 cm; 212 g" [ref=e2233]
+                - row "ASIN ‎B0HJB7MQ97" [ref=e2234]:
+                  - rowheader "ASIN" [ref=e2235]
+                  - cell "‎B0HJB7MQ97" [ref=e2236]
+          - generic [ref=e2239]:
+            - heading "Additional Information" [level=1] [ref=e2240]
+            - table [ref=e2242]:
+              - rowgroup [ref=e2243]:
+                - row "Manufacturer Apple, Apple Inc, One Apple Park Way, Cupertino, CA 95014, USA. or Apple India Private Limited 13th Floor, Prestige Minsk Square, Municipal No. 6, Cubbon Road, Bengaluru, Karnataka - 560001, India" [ref=e2244]:
+                  - rowheader "Manufacturer" [ref=e2245]
+                  - cell "Apple, Apple Inc, One Apple Park Way, Cupertino, CA 95014, USA. or Apple India Private Limited 13th Floor, Prestige Minsk Square, Municipal No. 6, Cubbon Road, Bengaluru, Karnataka - 560001, India" [ref=e2246]
+                - row "Packer Not Applicable for Apple (Always)" [ref=e2247]:
+                  - rowheader "Packer" [ref=e2248]
+                  - cell "Not Applicable for Apple (Always)" [ref=e2249]
+                - row "Importer (If applicable) Apple India Private Limited 13th Floor, Prestige Minsk Square, Municipal No. 6, Cubbon Road, Bengaluru, Karnataka - 560001, India" [ref=e2250]:
+                  - rowheader "Importer" [ref=e2251]
+                  - cell "(If applicable) Apple India Private Limited 13th Floor, Prestige Minsk Square, Municipal No. 6, Cubbon Road, Bengaluru, Karnataka - 560001, India" [ref=e2252]
+                - row "Item Weight 212 g" [ref=e2253]:
+                  - rowheader "Item Weight" [ref=e2254]
+                  - cell "212 g" [ref=e2255]
+                - row "Item Dimensions LxWxH 9 x 72 x 150 Millimeters" [ref=e2256]:
+                  - rowheader "Item Dimensions LxWxH" [ref=e2257]
+                  - cell "9 x 72 x 150 Millimeters" [ref=e2258]
+                - row "Net Quantity 1 Count" [ref=e2259]:
+                  - rowheader "Net Quantity" [ref=e2260]
+                  - cell "1 Count" [ref=e2261]
+                - row "Included Components USB-C Charge Cable, iPhone 18 Pro" [ref=e2262]:
+                  - rowheader "Included Components" [ref=e2263]
+                  - cell "USB-C Charge Cable, iPhone 18 Pro" [ref=e2264]
+                - row "Generic Name iPhone" [ref=e2265]:
+                  - rowheader "Generic Name" [ref=e2266]
+                  - cell "iPhone" [ref=e2267]
+    - generic [ref=e2269]:
+      - separator [ref=e2270]
+      - heading "What is in the box?" [level=2] [ref=e2271]
+      - generic [ref=e2272]:
+        - listitem [ref=e2273]: iPhone 18 Pro
+        - listitem [ref=e2274]: USB-C Charge Cable
+    - generic "Top reviews" [ref=e2277]:
+      - separator [ref=e2278]
+      - generic [ref=e2280]:
+        - generic [ref=e2281]:
+          - generic [ref=e2286]:
+            - heading "Customer reviews" [level=2] [ref=e2288]
+            - generic [ref=e2290]:
+              - generic [ref=e2292]:
+                - generic [ref=e2295]: 4.4 out of 5 stars
+                - generic [ref=e2298]: 4.4 out of 5
+              - generic [ref=e2299]: 29 global ratings
+            - list [ref=e2304]:
+              - listitem [ref=e2305]:
+                - link "80 percent of reviews have 5 stars" [ref=e2308] [cursor=pointer]:
+                  - /url: /portal/customer-reviews/B0HJB7MQ97/ref=acr_dp_hist_5?ie=UTF8&filterByStar=five_star&reviewerType=all_reviews#reviews-filter-bar
+                  - generic [ref=e2309]: 5 star
+                  - progressbar [ref=e2311]
+                  - generic [ref=e2312]: 80%
+              - listitem [ref=e2313]:
+                - link "8 percent of reviews have 4 stars" [ref=e2316] [cursor=pointer]:
+                  - /url: /portal/customer-reviews/B0HJB7MQ97/ref=acr_dp_hist_4?ie=UTF8&filterByStar=four_star&reviewerType=all_reviews#reviews-filter-bar
+                  - generic [ref=e2317]: 4 star
+                  - progressbar [ref=e2319]
+                  - generic [ref=e2320]: 8%
+              - listitem [ref=e2321]:
+                - generic "0 percent of reviews have 3 stars" [ref=e2324]:
+                  - generic [ref=e2325]: 3 star
+                  - progressbar [ref=e2327]
+                  - generic [ref=e2328]: 0%
+              - listitem [ref=e2329]:
+                - generic "0 percent of reviews have 2 stars" [ref=e2332]:
+                  - generic [ref=e2333]: 2 star
+                  - progressbar [ref=e2335]
+                  - generic [ref=e2336]: 0%
+              - listitem [ref=e2337]:
+                - link "12 percent of reviews have 1 stars" [ref=e2340] [cursor=pointer]:
+                  - /url: /portal/customer-reviews/B0HJB7MQ97/ref=acr_dp_hist_1?ie=UTF8&filterByStar=one_star&reviewerType=all_reviews#reviews-filter-bar
+                  - generic [ref=e2341]: 1 star
+                  - progressbar [ref=e2343]
+                  - generic [ref=e2344]: 12%
+            - button "How are ratings calculated?" [ref=e2349] [cursor=pointer]: How are ratings calculated?
+          - separator [ref=e2351]
+        - generic [ref=e2355]:
+          - generic [ref=e2358]:
+            - group [ref=e2361]:
+              - generic [ref=e2362]:
+                - heading "Reviews with images" [level=3] [ref=e2364]
+                - link "See all photos" [ref=e2367] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - group [ref=e2371]:
+                - list [ref=e2372]:
+                  - listitem [ref=e2373]:
+                    - button "Customer Image, click to open customer review" [ref=e2375] [cursor=pointer]:
+                      - img "Customer Image, click to open customer review" [ref=e2376]
+            - separator [ref=e2378]
+          - generic [ref=e2383]:
+            - generic [ref=e2384]:
+              - heading "Top reviews from India" [level=3] [ref=e2385]
+              - list [ref=e2386]:
+                - listitem [ref=e2387]:
+                  - generic [ref=e2390]:
+                    - link "Mohd Shariq" [ref=e2392] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AEXLWIWFDNZ2D6AJNERQ2COLRY3A?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2395]
+                      - generic [ref=e2397]: Mohd Shariq
+                    - generic [ref=e2400]: 5 out of 5 stars
+                    - link "Good" [ref=e2401] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R32FI8U01WTLLY/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "Good" [level=5] [ref=e2402]
+                    - generic [ref=e2403]: Reviewed in India on 10 October 2026
+                    - generic [ref=e2404]:
+                      - 'link "Colour: Glacier Size: 256 GB Configuration: Without Apple Care" [ref=e2405] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJB3HXRB/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2406]: "Colour: Glacier"
+                        - generic [ref=e2407]: "Size: 256 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2410] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - paragraph [ref=e2420]: Good 💯
+                    - generic [ref=e2422]:
+                      - generic [ref=e2426] [cursor=pointer]:
+                        - button "Helpful" [ref=e2427]
+                        - generic [ref=e2429]: Helpful
+                      - img [ref=e2430]
+                      - button "Report Review" [ref=e2432] [cursor=pointer]: Report
+                - listitem [ref=e2433]:
+                  - generic [ref=e2436]:
+                    - link "Fatima Communication" [ref=e2438] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AF4ITHNSUTU5VY2P2B775IXAOCUQ?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2441]
+                      - generic [ref=e2443]: Fatima Communication
+                    - generic [ref=e2446]: 5 out of 5 stars
+                    - link "👌👌" [ref=e2447] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R2OBIC65ARRNEL/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "👌👌" [level=5] [ref=e2448]
+                    - generic [ref=e2449]: Reviewed in India on 10 October 2026
+                    - generic [ref=e2450]:
+                      - 'link "Colour: Burgundy Size: 256 GB Configuration: Without Apple Care" [ref=e2451] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJ9W3ZND/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2452]: "Colour: Burgundy"
+                        - generic [ref=e2453]: "Size: 256 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2456] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - paragraph [ref=e2466]: Excellent device
+                    - generic [ref=e2467]: One person found this helpful
+                    - generic [ref=e2469]:
+                      - generic [ref=e2473] [cursor=pointer]:
+                        - button "Helpful" [ref=e2474]
+                        - generic [ref=e2476]: Helpful
+                      - img [ref=e2477]
+                      - button "Report Review" [ref=e2479] [cursor=pointer]: Report
+                - listitem [ref=e2480]:
+                  - generic [ref=e2483]:
+                    - link "Amal" [ref=e2485] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AFHOCEUXBFW6NR3H7LAFTD42CHDQ?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2488]
+                      - generic [ref=e2490]: Amal
+                    - generic [ref=e2493]: 5 out of 5 stars
+                    - link "Go for it" [ref=e2494] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/RL47G0GYM2QFZ/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "Go for it" [level=5] [ref=e2495]
+                    - generic [ref=e2496]: Reviewed in India on 9 October 2026
+                    - generic [ref=e2497]:
+                      - 'link "Colour: Black Size: 256 GB Configuration: Without Apple Care" [ref=e2498] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJB7MQ97/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2499]: "Colour: Black"
+                        - generic [ref=e2500]: "Size: 256 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2503] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - paragraph [ref=e2513]: Great quaity
+                    - generic [ref=e2514]: 2 people found this helpful
+                    - generic [ref=e2516]:
+                      - generic [ref=e2520] [cursor=pointer]:
+                        - button "Helpful" [ref=e2521]
+                        - generic [ref=e2523]: Helpful
+                      - img [ref=e2524]
+                      - button "Report Review" [ref=e2526] [cursor=pointer]: Report
+                - listitem [ref=e2527]:
+                  - generic [ref=e2530]:
+                    - link "Am" [ref=e2532] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AFVFFNLPECOMZFE2JAQNZS63PDZA?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2535]
+                      - generic [ref=e2537]: Am
+                    - generic [ref=e2540]: 1 out of 5 stars
+                    - link "Not good" [ref=e2541] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/RNTD13KS5T749/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "Not good" [level=5] [ref=e2542]
+                    - generic [ref=e2543]: Reviewed in India on 23 September 2026
+                    - 'link "Colour: Black Size: 512 GB Configuration: Without Apple Care" [ref=e2545] [cursor=pointer]':
+                      - /url: /portal/customer-reviews/B0HJB77H4Y/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                      - generic [ref=e2546]: "Colour: Black"
+                      - generic [ref=e2547]: "Size: 512 GB"
+                      - text: "Configuration: Without Apple Care"
+                    - generic [ref=e2556]:
+                      - paragraph [ref=e2557]: Not good just average phone .
+                      - paragraph [ref=e2558]: Overpriced .
+                      - paragraph [ref=e2559]: Don't know why this price hike with minute changes than 17 pro.
+                    - generic [ref=e2560]: 346 people found this helpful
+                    - generic [ref=e2562]:
+                      - generic [ref=e2566] [cursor=pointer]:
+                        - button "Helpful" [ref=e2567]
+                        - generic [ref=e2569]: Helpful
+                      - img [ref=e2570]
+                      - button "Report Review" [ref=e2572] [cursor=pointer]: Report
+                - listitem [ref=e2573]:
+                  - generic [ref=e2576]:
+                    - link "Swadhin Sonowal" [ref=e2578] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AFYS4FNXUBWJJCZ35V7WNHWTI5IQ?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2581]
+                      - generic [ref=e2583]: Swadhin Sonowal
+                    - generic [ref=e2586]: 5 out of 5 stars
+                    - link "Super fast delivery and in great condition" [ref=e2587] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R1A3WKGOZJZIZA/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "Super fast delivery and in great condition" [level=5] [ref=e2588]
+                    - generic [ref=e2589]: Reviewed in India on 2 October 2026
+                    - generic [ref=e2590]:
+                      - 'link "Colour: Black Size: 1 TB Configuration: Without Apple Care" [ref=e2591] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJBHM583/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2592]: "Colour: Black"
+                        - generic [ref=e2593]: "Size: 1 TB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2596] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - generic [ref=e2605]:
+                      - paragraph [ref=e2606]: Thank you for shipping the preorder item on time earlier than the availability in many Apple stores nearby.
+                      - paragraph [ref=e2607]: Phone is in superb condition as
+                      - paragraph [ref=e2608]: Excellent experience
+                    - generic [ref=e2609]: 6 people found this helpful
+                    - generic [ref=e2611]:
+                      - generic [ref=e2615] [cursor=pointer]:
+                        - button "Helpful" [ref=e2616]
+                        - generic [ref=e2618]: Helpful
+                      - img [ref=e2619]
+                      - button "Report Review" [ref=e2621] [cursor=pointer]: Report
+                - listitem [ref=e2622]:
+                  - generic [ref=e2625]:
+                    - link "Ashwin" [ref=e2627] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AFJPCE7OLEZ6VOZVZG4F3Y3A4HPA?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2630]
+                      - generic [ref=e2632]: Ashwin
+                    - generic [ref=e2635]: 5 out of 5 stars
+                    - link "iPhone 18Pro 512Gb Black Variant" [ref=e2636] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R29XTBB591KNYN/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "iPhone 18Pro 512Gb Black Variant" [level=5] [ref=e2637]
+                    - generic [ref=e2638]: Reviewed in India on 5 October 2026
+                    - generic [ref=e2639]:
+                      - 'link "Colour: Black Size: 512 GB Configuration: Without Apple Care" [ref=e2640] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJB77H4Y/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2641]: "Colour: Black"
+                        - generic [ref=e2642]: "Size: 512 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2645] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - paragraph [ref=e2655]: Excellent product.
+                    - generic [ref=e2656]: 2 people found this helpful
+                    - generic [ref=e2658]:
+                      - generic [ref=e2662] [cursor=pointer]:
+                        - button "Helpful" [ref=e2663]
+                        - generic [ref=e2665]: Helpful
+                      - img [ref=e2666]
+                      - button "Report Review" [ref=e2668] [cursor=pointer]: Report
+                - listitem [ref=e2669]:
+                  - generic [ref=e2672]:
+                    - link "Sumit Gupta" [ref=e2674] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AEKZMWIJ7SWOXPQ4LRPP4LZ6PPVA?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2677]
+                      - generic [ref=e2679]: Sumit Gupta
+                    - generic [ref=e2682]: 5 out of 5 stars
+                    - link "It’s an iPhone" [ref=e2683] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R25GVF1S37QG22/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "It’s an iPhone" [level=5] [ref=e2684]
+                    - generic [ref=e2685]: Reviewed in India on 25 September 2026
+                    - generic [ref=e2686]:
+                      - 'link "Colour: Black Size: 256 GB Configuration: Without Apple Care" [ref=e2687] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJB7MQ97/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2688]: "Colour: Black"
+                        - generic [ref=e2689]: "Size: 256 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2692] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - paragraph [ref=e2702]: Obviously the price is increased, but overall the phone is good .. I have upgraded from 15pro…
+                    - generic [ref=e2703]: 47 people found this helpful
+                    - generic [ref=e2705]:
+                      - generic [ref=e2709] [cursor=pointer]:
+                        - button "Helpful" [ref=e2710]
+                        - generic [ref=e2712]: Helpful
+                      - img [ref=e2713]
+                      - button "Report Review" [ref=e2715] [cursor=pointer]: Report
+                - listitem [ref=e2716]:
+                  - generic [ref=e2719]:
+                    - link "Sachin Yadav" [ref=e2721] [cursor=pointer]:
+                      - /url: /gp/profile/amzn1.account.AEHQQUWI76UBRGP4VDCRTC5P3PMA?ref=cm_cr_dp_d_bdcrb_top
+                      - img [ref=e2724]
+                      - generic [ref=e2726]: Sachin Yadav
+                    - generic [ref=e2729]: 5 out of 5 stars
+                    - link "Best smartphone under 2 lakh to buy." [ref=e2730] [cursor=pointer]:
+                      - /url: /portal/customer-reviews/srp/-/R1G5M94RKJQB5W/ref=cm_cr_dp_d_rvw_ttl?_encoding=UTF8&ie=UTF8
+                      - heading "Best smartphone under 2 lakh to buy." [level=5] [ref=e2731]
+                    - generic [ref=e2732]: Reviewed in India on 27 September 2026
+                    - generic [ref=e2733]:
+                      - 'link "Colour: Silver Size: 512 GB Configuration: Without Apple Care" [ref=e2734] [cursor=pointer]':
+                        - /url: /portal/customer-reviews/B0HJB3GZ2C/ref=cm_cr_dp_d_rvw_fmt?_encoding=UTF8&formatType=current_format
+                        - generic [ref=e2735]: "Colour: Silver"
+                        - generic [ref=e2736]: "Size: 512 GB"
+                        - text: "Configuration: Without Apple Care"
+                      - link "Verified Purchase" [ref=e2739] [cursor=pointer]:
+                        - /url: /gp/help/customer/display.html/ref=cm_cr_dp_d_rvw_avp?ie=UTF8&nodeId=G8UYX7LALQC8V9KA
+                    - generic [ref=e2747]:
+                      - generic [ref=e2749]:
+                        - region "Video Player" [ref=e2750]:
+                          - application [ref=e2751]
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic: No spoken audio
+                          - text: .
+                        - button "Play video" [ref=e2752] [cursor=pointer]
+                      - paragraph [ref=e2757]: Great phone. Very smooth. Cameras are great. Overall excellent product. Upgraded for iphone 12 to 18 pro. Worth buy 💯.
+                    - button "Best smartphone under 2 lakh to buy." [ref=e2760] [cursor=pointer]:
+                      - img "Best smartphone under 2 lakh to buy." [ref=e2761]
+                    - generic [ref=e2762]: 80 people found this helpful
+                    - generic [ref=e2764]:
+                      - generic [ref=e2768] [cursor=pointer]:
+                        - button "Helpful" [ref=e2769]
+                        - generic [ref=e2771]: Helpful
+                      - img [ref=e2772]
+                      - button "Report Review" [ref=e2774] [cursor=pointer]: Report
+            - link "See more reviews" [ref=e2776] [cursor=pointer]:
+              - /url: /portal/customer-reviews/B0HJB7MQ97/ref=cm_cr_dp_d_show_all_top?_encoding=UTF8&ie=UTF8&reviewerType=all_reviews
+              - generic [ref=e2777]: See more reviews
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e2778]:
+    - button "Back to top" [ref=e2779] [cursor=pointer]:
+      - generic [ref=e2780]: Back to top
+    - generic [ref=e2781]:
+      - generic [ref=e2782]:
+        - heading "Get to Know Us" [level=6] [ref=e2783]
+        - list [ref=e2784]:
+          - listitem [ref=e2785]:
+            - link "About Amazon" [ref=e2786] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2787]:
+            - link "Careers" [ref=e2788] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e2789]:
+            - link "Press Releases" [ref=e2790] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2791]:
+            - link "Amazon Science" [ref=e2792] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e2794]:
+        - heading "Connect with Us" [level=6] [ref=e2795]
+        - list [ref=e2796]:
+          - listitem [ref=e2797]:
+            - link "Facebook" [ref=e2798] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e2799]:
+            - link "Twitter" [ref=e2800] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e2801]:
+            - link "Instagram" [ref=e2802] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e2804]:
+        - heading "Make Money with Us" [level=6] [ref=e2805]
+        - list [ref=e2806]:
+          - listitem [ref=e2807]:
+            - link "Sell on Amazon" [ref=e2808] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e2809]:
+            - link "Sell under Amazon Accelerator" [ref=e2810] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e2811]:
+            - link "Protect and Build Your Brand" [ref=e2812] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e2813]:
+            - link "Amazon Global Selling" [ref=e2814] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e2815]:
+            - link "Supply to Amazon" [ref=e2816] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e2817]:
+            - link "Become an Affiliate" [ref=e2818] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e2819]:
+            - link "Fulfilment by Amazon" [ref=e2820] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e2821]:
+            - link "Advertise Your Products" [ref=e2822] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e2823]:
+            - link "Amazon Pay on Merchants" [ref=e2824] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e2826]:
+        - heading "Let Us Help You" [level=6] [ref=e2827]
+        - list [ref=e2828]:
+          - listitem [ref=e2829]:
+            - link "Your Account" [ref=e2830] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e2831]:
+            - link "Returns Centre" [ref=e2832] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e2833]:
+            - link "Recalls and Product Safety Alerts" [ref=e2834] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e2835]:
+            - link "100% Purchase Protection" [ref=e2836] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e2837]:
+            - link "Amazon App Download" [ref=e2838] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e2839]:
+            - link "Help" [ref=e2840] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e2842]:
+      - link "Amazon India Home" [ref=e2845] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e2848]:
+        - generic [ref=e2849]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e2850] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e2852]: English
+          - button "Expand to Change Language or Country" [ref=e2853] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e2854] [cursor=pointer]:
+          - generic [ref=e2856]: India
+    - generic "More on Amazon" [ref=e2857]:
+      - generic "More on Amazon" [ref=e2858]:
+        - list [ref=e2859]:
+          - listitem [ref=e2860]:
+            - link "AbeBooks Books, art & collectibles" [ref=e2861] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e2862]
+              - generic [ref=e2863]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e2864]
+          - listitem [ref=e2865]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e2866] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e2867]
+              - generic [ref=e2868]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e2869]
+          - listitem [ref=e2870]:
+            - link "Audible Download Audio Books" [ref=e2871] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e2872]
+              - generic [ref=e2873]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e2874]
+          - listitem [ref=e2875]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e2876] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e2877]
+              - generic [ref=e2878]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e2879]:
+          - listitem [ref=e2880]:
+            - link "Shopbop Designer Fashion Brands" [ref=e2881] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e2882]
+              - generic [ref=e2883]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e2884]
+          - listitem [ref=e2885]:
+            - link "Amazon Business Everything For Your Business" [ref=e2886] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e2887]
+              - generic [ref=e2888]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e2889]
+          - listitem [ref=e2890]:
+            - link "Amazon Music Stream millions of songs" [ref=e2891] [cursor=pointer]:
+              - /url: /music/player?ref=footer_apm
+              - heading "Amazon Music" [level=5] [ref=e2892]
+              - generic [ref=e2893]: Stream millions of songs
+          - listitem [ref=e2894]
+          - listitem [ref=e2895]
+    - generic [ref=e2896]:
+      - list [ref=e2897]:
+        - listitem [ref=e2898]:
+          - link "Conditions of Use & Sale" [ref=e2899] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e2900]:
+          - link "Privacy Notice" [ref=e2901] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e2902]:
+          - link "Interest-Based Ads" [ref=e2903] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e2904]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e2906]:
+    - iframe [ref=f4e2]:
+      - generic [active]:
+        - img [ref=f5e1]
+        - img [ref=f5e2]
+        - img [ref=f5e3]
+        - img [ref=f5e4]
